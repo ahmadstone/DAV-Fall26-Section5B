@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CityLight · Public feeder explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="model.js"></script>
+  <script defer src="public.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="wrap brand">CityLight <span>Public feeder explorer</span></div></header>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">2025 electricity service</p>
+      <h1>How is my feeder doing?</h1>
+      <p class="intro">A feeder carries electricity to a group of customers. Compare all 40 and see where the proposed improvements could make a difference.</p>
+    </section>
+    <section class="toolbar" aria-label="Feeder filters">
+      <label>Region <select id="region"><option value="">All regions</option></select></label>
+      <label>Find a feeder <input id="search" type="search" placeholder="Name or feeder ID"></label>
+      <label>Investment <select id="funding"><option value="">All feeders</option><option value="yes">Selected</option><option value="no">Deferred</option></select></label>
+      <label>View <select id="view"><option value="current">Current</option><option value="expected">Expected</option></select></label>
+    </section>
+    <div class="public-grid">
+      <section class="panel" aria-labelledby="comparison-title">
+        <div class="panel-title"><h2 id="comparison-title">Compare feeders</h2><span id="count" class="muted" aria-live="polite"></span></div>
+        <div class="table-scroll">
+          <table class="comparison">
+            <thead><tr><th scope="col">Feeder</th><th scope="col">Energy lost</th><th scope="col">Bills paid</th><th scope="col">Outage hours</th><th scope="col">Customers</th></tr></thead>
+            <tbody id="feeders"></tbody>
+          </table>
+        </div>
+        <p id="empty" class="panel-note" hidden>No feeders match these filters.</p>
+      </section>
+      <section class="panel history" aria-labelledby="selected-name">
+        <div class="panel-title"><div><p class="eyebrow" id="selected-region"></p><h2 id="selected-name"></h2></div></div>
+        <div id="detail" class="panel-body">
+          <p id="decision"></p>
+          <label>Monthly history <select id="metric"><option value="loss">Energy lost (%)</option><option value="payment">Bills paid (%)</option><option value="hours">Outage hours</option></select></label>
+          <p class="plot-key" id="plot-key"></p>
+          <canvas id="history" role="img" aria-label="Monthly history chart"></canvas>
+          <details><summary>Monthly values</summary><table class="history-table"><thead id="history-head"></thead><tbody id="history-rows"></tbody></table></details>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <p>Energy lost is the share of measured supply that was never billed. The gap can have several causes, including normal network losses and meter problems. Bills paid uses records with known payment amounts. Outage hours add up logged events with valid times.</p>
+      <p>The 2025 baseline includes corrected Rural meter readings. Expected figures apply the midpoint of each intervention’s estimated effect to the same 2025 baseline. Gaps in the chart mean a reading could not be used.</p>
+    </footer>
+  </main>
+</body>
+</html>

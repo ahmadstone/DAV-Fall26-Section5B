@@ -1,0 +1,10 @@
+feeder_id,region,option,cost
+F02,Central,smart,8
+F03,Central,community,3
+F08,Central,community,3
+F15,Industrial,community,3
+F29,Suburban,cabling,12
+F29,Suburban,smart,8
+F30,Suburban,community,3
+F34,Rural,upgrade,15
+F39,Rural,upgrade,15

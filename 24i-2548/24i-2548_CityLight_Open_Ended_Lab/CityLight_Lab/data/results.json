@@ -1,0 +1,702 @@
+{
+  "options": {
+    "cabling": {
+      "name": "Anti-theft cabling",
+      "cost": 12,
+      "low": 0.3,
+      "high": 0.5
+    },
+    "upgrade": {
+      "name": "Transformer upgrade",
+      "cost": 15,
+      "low": 0.45,
+      "high": 0.7
+    },
+    "smart": {
+      "name": "Smart metering",
+      "cost": 8,
+      "low": 0.35,
+      "high": 0.6
+    },
+    "community": {
+      "name": "Community recovery programme",
+      "cost": 3,
+      "low": 0.1,
+      "high": 0.25
+    }
+  },
+  "before": [
+    {
+      "region": "Company",
+      "supplied_kwh": 133848760.0,
+      "loss_kwh": 24789832.0,
+      "loss_rate": 0.18520778227605544,
+      "unweighted_loss": 0.19152258359501298,
+      "payment": 0.8767343964000668,
+      "unpaid_rs": 556288211,
+      "outage_hours": 2742.6833333333334,
+      "low": "F18",
+      "low_rate": 0.04883336935269557,
+      "high": "F04",
+      "high_rate": 0.3523222870400321
+    },
+    {
+      "region": "Central",
+      "supplied_kwh": 36184002.0,
+      "loss_kwh": 6072845.0,
+      "loss_rate": 0.167832319929675,
+      "unweighted_loss": 0.18241670241777463,
+      "payment": 0.865449285664541,
+      "unpaid_rs": 179233544,
+      "outage_hours": 592.05,
+      "low": "F07",
+      "low_rate": 0.1240901530324254,
+      "high": "F04",
+      "high_rate": 0.3523222870400321
+    },
+    {
+      "region": "Industrial",
+      "supplied_kwh": 37607355.0,
+      "loss_kwh": 3981564.0,
+      "loss_rate": 0.10587194978216362,
+      "unweighted_loss": 0.10240613599097763,
+      "payment": 0.9246217321507083,
+      "unpaid_rs": 119765145,
+      "outage_hours": 577.5666666666666,
+      "low": "F18",
+      "low_rate": 0.04883336935269557,
+      "high": "F19",
+      "high_rate": 0.15141861235702345
+    },
+    {
+      "region": "Rural",
+      "supplied_kwh": 30137310.0,
+      "loss_kwh": 8391805.0,
+      "loss_rate": 0.27845235689582115,
+      "unweighted_loss": 0.2722058446603171,
+      "payment": 0.819717905242632,
+      "unpaid_rs": 117972494,
+      "outage_hours": 957.4999999999999,
+      "low": "F37",
+      "low_rate": 0.12949570531871138,
+      "high": "F40",
+      "high_rate": 0.34048760529987515
+    },
+    {
+      "region": "Suburban",
+      "supplied_kwh": 29920093.0,
+      "loss_kwh": 6343618.0,
+      "loss_rate": 0.21201865916660084,
+      "unweighted_loss": 0.20906165131098264,
+      "payment": 0.8514113105896265,
+      "unpaid_rs": 139317028,
+      "outage_hours": 615.5666666666666,
+      "low": "F27",
+      "low_rate": 0.08779854826919917,
+      "high": "F25",
+      "high_rate": 0.3225313787280725
+    }
+  ],
+  "after": [
+    {
+      "region": "Company",
+      "supplied_kwh": 132563337.84210527,
+      "loss_kwh": 23504409.842105262,
+      "loss_rate": 0.17730701583646835,
+      "unweighted_loss": 0.18342870257478538,
+      "payment": 0.8767343964000668,
+      "unpaid_rs": 556288211,
+      "outage_hours": 2742.6833333333334,
+      "low": "F18",
+      "low_rate": 0.04883336935269557,
+      "high": "F04",
+      "high_rate": 0.3523222870400321
+    },
+    {
+      "region": "Central",
+      "supplied_kwh": 36184002.0,
+      "loss_kwh": 6072845.0,
+      "loss_rate": 0.167832319929675,
+      "unweighted_loss": 0.18241670241777463,
+      "payment": 0.865449285664541,
+      "unpaid_rs": 179233544,
+      "outage_hours": 592.05,
+      "low": "F07",
+      "low_rate": 0.1240901530324254,
+      "high": "F04",
+      "high_rate": 0.3523222870400321
+    },
+    {
+      "region": "Industrial",
+      "supplied_kwh": 37607355.0,
+      "loss_kwh": 3981564.0,
+      "loss_rate": 0.10587194978216362,
+      "unweighted_loss": 0.10240613599097763,
+      "payment": 0.9246217321507083,
+      "unpaid_rs": 119765145,
+      "outage_hours": 577.5666666666666,
+      "low": "F18",
+      "low_rate": 0.04883336935269557,
+      "high": "F19",
+      "high_rate": 0.15141861235702345
+    },
+    {
+      "region": "Rural",
+      "supplied_kwh": 28851887.842105262,
+      "loss_kwh": 7106382.842105264,
+      "loss_rate": 0.24630564491986207,
+      "unweighted_loss": 0.23983032057940665,
+      "payment": 0.819717905242632,
+      "unpaid_rs": 117972494,
+      "outage_hours": 957.4999999999999,
+      "low": "F37",
+      "low_rate": 0.08906456136342109,
+      "high": "F40",
+      "high_rate": 0.3101506792675106
+    },
+    {
+      "region": "Suburban",
+      "supplied_kwh": 29920093.0,
+      "loss_kwh": 6343618.0,
+      "loss_rate": 0.21201865916660084,
+      "unweighted_loss": 0.20906165131098264,
+      "payment": 0.8514113105896265,
+      "unpaid_rs": 139317028,
+      "outage_hours": 615.5666666666666,
+      "low": "F27",
+      "low_rate": 0.08779854826919917,
+      "high": "F25",
+      "high_rate": 0.3225313787280725
+    }
+  ],
+  "tests": [
+    {
+      "label": "Peak loading vs total outage hours",
+      "n": 40,
+      "rho": 0.7172944329857354,
+      "p": 1.9105998626546393e-07,
+      "within_region_r": 0.7571709684534101,
+      "within_region_p": 0.0001,
+      "holm_p": 1.9105998626546393e-07
+    },
+    {
+      "label": "Energy loss vs nonpayment rates",
+      "n": 40,
+      "rho": 0.880863039399625,
+      "p": 6.589755144561116e-14,
+      "within_region_r": 0.826874410549795,
+      "within_region_p": 0.0001,
+      "holm_p": 1.3179510289122232e-13
+    }
+  ],
+  "plans": {
+    "original": {
+      "actions": [
+        {
+          "feeder_id": "F02",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F03",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F08",
+          "region": "Central",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F15",
+          "region": "Industrial",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "cabling",
+          "cost": 12
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F30",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F34",
+          "region": "Rural",
+          "option": "upgrade",
+          "cost": 15
+        },
+        {
+          "feeder_id": "F39",
+          "region": "Rural",
+          "option": "upgrade",
+          "cost": 15
+        },
+        {
+          "feeder_id": "F40",
+          "region": "Rural",
+          "option": "upgrade",
+          "cost": 15
+        }
+      ],
+      "cost": 100,
+      "outcomes": {
+        "low": {
+          "cash_rs": 51920407.849999994,
+          "saved_kwh": 405594.6,
+          "saved_hours": 55.665000000000006,
+          "saved_customer_hours": 134402.43000000002,
+          "payback_years": 1.9260249320248746
+        },
+        "mid": {
+          "cash_rs": 71393762.8,
+          "saved_kwh": 540792.8,
+          "saved_hours": 71.1275,
+          "saved_customer_hours": 171736.43833333332,
+          "payback_years": 1.4006825817562876
+        },
+        "high": {
+          "cash_rs": 90867117.75,
+          "saved_kwh": 675991.0,
+          "saved_hours": 86.59,
+          "saved_customer_hours": 209070.44666666666,
+          "payback_years": 1.1005081098217182
+        }
+      }
+    },
+    "original_cash": {
+      "actions": [
+        {
+          "feeder_id": "F02",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F03",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F05",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F08",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F09",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F14",
+          "region": "Industrial",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F15",
+          "region": "Industrial",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F17",
+          "region": "Industrial",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F21",
+          "region": "Suburban",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F22",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F23",
+          "region": "Suburban",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F30",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F36",
+          "region": "Rural",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F39",
+          "region": "Rural",
+          "option": "community",
+          "cost": 3
+        }
+      ],
+      "cost": 100,
+      "outcomes": {
+        "low": {
+          "cash_rs": 100547667.60000001,
+          "saved_kwh": 0.0,
+          "saved_hours": 0.0,
+          "saved_customer_hours": 0.0,
+          "payback_years": 0.9945531546074371
+        },
+        "mid": {
+          "cash_rs": 138853380.0,
+          "saved_kwh": 0.0,
+          "saved_hours": 0.0,
+          "saved_customer_hours": 0.0,
+          "payback_years": 0.7201841251541734
+        },
+        "high": {
+          "cash_rs": 177159092.4,
+          "saved_kwh": 0.0,
+          "saved_hours": 0.0,
+          "saved_customer_hours": 0.0,
+          "payback_years": 0.5644643955062393
+        }
+      }
+    },
+    "revised": {
+      "actions": [
+        {
+          "feeder_id": "F02",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F03",
+          "region": "Central",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F08",
+          "region": "Central",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F15",
+          "region": "Industrial",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "cabling",
+          "cost": 12
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F30",
+          "region": "Suburban",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F34",
+          "region": "Rural",
+          "option": "upgrade",
+          "cost": 15
+        },
+        {
+          "feeder_id": "F39",
+          "region": "Rural",
+          "option": "upgrade",
+          "cost": 15
+        }
+      ],
+      "cost": 70,
+      "outcomes": {
+        "low": {
+          "cash_rs": 32600931.849999998,
+          "saved_kwh": 405594.6,
+          "saved_hours": 35.160000000000004,
+          "saved_customer_hours": 91095.87000000001,
+          "payback_years": 2.147177888106901
+        },
+        "mid": {
+          "cash_rs": 48210391.6,
+          "saved_kwh": 540792.8,
+          "saved_hours": 44.92666666666666,
+          "saved_customer_hours": 116400.27833333332,
+          "payback_years": 1.4519691227731077
+        },
+        "high": {
+          "cash_rs": 63819851.349999994,
+          "saved_kwh": 675991.0,
+          "saved_hours": 54.69333333333333,
+          "saved_customer_hours": 141704.68666666665,
+          "payback_years": 1.096837402771544
+        }
+      }
+    },
+    "cash": {
+      "actions": [
+        {
+          "feeder_id": "F02",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F03",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F05",
+          "region": "Central",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F08",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F09",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F15",
+          "region": "Industrial",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F17",
+          "region": "Industrial",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F30",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F36",
+          "region": "Rural",
+          "option": "community",
+          "cost": 3
+        }
+      ],
+      "cost": 70,
+      "outcomes": {
+        "low": {
+          "cash_rs": 78072880.94999999,
+          "saved_kwh": 0.0,
+          "saved_hours": 0.0,
+          "saved_customer_hours": 0.0,
+          "payback_years": 0.896598141995425
+        },
+        "mid": {
+          "cash_rs": 107644948.32500002,
+          "saved_kwh": 0.0,
+          "saved_hours": 0.0,
+          "saved_customer_hours": 0.0,
+          "payback_years": 0.6502859733710592
+        },
+        "high": {
+          "cash_rs": 137217015.7,
+          "saved_kwh": 0.0,
+          "saved_hours": 0.0,
+          "saved_customer_hours": 0.0,
+          "payback_years": 0.5101408133889331
+        }
+      }
+    },
+    "budget_only": {
+      "actions": [
+        {
+          "feeder_id": "F02",
+          "region": "Central",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F03",
+          "region": "Central",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F08",
+          "region": "Central",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F15",
+          "region": "Industrial",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "cabling",
+          "cost": 12
+        },
+        {
+          "feeder_id": "F29",
+          "region": "Suburban",
+          "option": "smart",
+          "cost": 8
+        },
+        {
+          "feeder_id": "F30",
+          "region": "Suburban",
+          "option": "community",
+          "cost": 3
+        },
+        {
+          "feeder_id": "F34",
+          "region": "Rural",
+          "option": "upgrade",
+          "cost": 15
+        },
+        {
+          "feeder_id": "F39",
+          "region": "Rural",
+          "option": "upgrade",
+          "cost": 15
+        }
+      ],
+      "cost": 70,
+      "outcomes": {
+        "low": {
+          "cash_rs": 32600931.849999998,
+          "saved_kwh": 405594.6,
+          "saved_hours": 35.160000000000004,
+          "saved_customer_hours": 91095.87000000001,
+          "payback_years": 2.147177888106901
+        },
+        "mid": {
+          "cash_rs": 48210391.6,
+          "saved_kwh": 540792.8,
+          "saved_hours": 44.92666666666666,
+          "saved_customer_hours": 116400.27833333332,
+          "payback_years": 1.4519691227731077
+        },
+        "high": {
+          "cash_rs": 63819851.349999994,
+          "saved_kwh": 675991.0,
+          "saved_hours": 54.69333333333333,
+          "saved_customer_hours": 141704.68666666665,
+          "payback_years": 1.096837402771544
+        }
+      }
+    }
+  },
+  "notes": {
+    "F15": [
+      {
+        "date": "2025-05-06",
+        "note": "Meter replaced. Supply recorded for only part of the month."
+      }
+    ],
+    "F04": [
+      {
+        "date": "2025-06-11",
+        "note": "Illegal hook connections seen near market area."
+      }
+    ],
+    "F07": [
+      {
+        "date": "2025-07-01",
+        "note": "Renamed to Heritage Feeder from July."
+      }
+    ],
+    "F28": [
+      {
+        "date": "2025-07-01",
+        "note": "Renamed to New Valley Feeder from July."
+      }
+    ],
+    "F25": [
+      {
+        "date": "2025-07-23",
+        "note": "Several meters found damaged or bypassed."
+      }
+    ],
+    "F22": [
+      {
+        "date": "2025-08-02",
+        "note": "Meter reader reports access problem. Readings entered by hand."
+      }
+    ],
+    "F13": [
+      {
+        "date": "2025-08-19",
+        "note": "Major consumer plant closed for annual maintenance."
+      }
+    ],
+    "F31": [
+      {
+        "date": "2025-10-14",
+        "note": "Grid meter reading appears higher than usual. Not yet checked."
+      }
+    ]
+  }
+}

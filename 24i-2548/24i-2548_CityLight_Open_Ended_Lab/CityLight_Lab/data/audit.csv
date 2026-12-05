@@ -1,0 +1,1127 @@
+source,csv_line,rule,action,before,after
+billing_records,9,Missing or invalid payment pair,Exclude pair from collection and recovery,"(5474589, None)",None
+billing_records,42,Missing or invalid payment pair,Exclude pair from collection and recovery,"(1568935, None)",None
+billing_records,44,Feeder alias or formatting,Link to register ID,Cold Store Fdr,F20 Cold Store Feeder
+billing_records,50,Feeder alias or formatting,Link to register ID,TUBEWELL FEEDER,F34 Tubewell Feeder
+billing_records,53,Feeder alias or formatting,Link to register ID,Meadow,F29 Meadow Feeder
+billing_records,61,Tariff name,Standardize tariff,Ind.,Industrial
+billing_records,66,Feeder alias or formatting,Link to register ID,pasture feeder,F37 Pasture Feeder
+billing_records,68,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,75,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,82,Feeder alias or formatting,Link to register ID,Clocktower Feeder  ,F01 Clocktower Feeder
+billing_records,89,Feeder alias or formatting,Link to register ID,Canal Feeder  ,F31 Canal Feeder
+billing_records,92,Feeder alias or formatting,Link to register ID,Meadow-Feeder,F29 Meadow Feeder
+billing_records,94,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,98,Feeder alias or formatting,Link to register ID,WAREHOUSE FEEDER,F14 Warehouse Feeder
+billing_records,103,Missing or invalid payment pair,Exclude pair from collection and recovery,"(3077147, None)",None
+billing_records,103,Tariff name,Standardize tariff,COMMERCIAL,Commercial
+billing_records,126,Feeder alias or formatting,Link to register ID,STATION FEEDER,F06 Station Feeder
+billing_records,128,Missing or invalid payment pair,Exclude pair from collection and recovery,"(3419702, None)",None
+billing_records,130,Missing or invalid payment pair,Exclude pair from collection and recovery,"(1536912, None)",None
+billing_records,142,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,146,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,147,Feeder alias or formatting,Link to register ID,orchard feeder,F26 Orchard Feeder
+billing_records,149,Feeder alias or formatting,Link to register ID,STONEBRIDGE FEEDER,F39 Stonebridge Feeder
+billing_records,155,Feeder alias or formatting,Link to register ID,steel yard feeder,F16 Steel Yard Feeder
+billing_records,174,Feeder alias or formatting,Link to register ID,CANAL FEEDER,F31 Canal Feeder
+billing_records,179,Exact duplicate,Discard duplicate,"{'feeder_name': 'Steel Yard Feeder', 'month': '2025-05', 'tariff_category': 'Domestic', 'amount_billed_rs': '906600', 'amount_paid_rs': '886853'}",Retained CSV line 71
+billing_records,201,Feeder alias or formatting,Link to register ID,Pasture Feeder  ,F37 Pasture Feeder
+billing_records,203,Exact duplicate,Discard duplicate,"{'feeder_name': 'Packaging Feeder', 'month': '2025-11', 'tariff_category': 'Domestic', 'amount_billed_rs': '913103', 'amount_paid_rs': '764236'}",Retained CSV line 49
+billing_records,221,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,227,Feeder alias or formatting,Link to register ID,Warehouse-Feeder,F14 Warehouse Feeder
+billing_records,232,Missing or invalid payment pair,Exclude pair from collection and recovery,"(1710650, None)",None
+billing_records,235,Feeder alias or formatting,Link to register ID,Harvest,F33 Harvest Feeder
+billing_records,245,Feeder alias or formatting,Link to register ID,Windmill Fdr,F32 Windmill Feeder
+billing_records,247,Tariff name,Standardize tariff,AGRICULTURAL,Agricultural
+billing_records,248,Feeder alias or formatting,Link to register ID,RIVERSIDE FEEDER,F27 Riverside Feeder
+billing_records,249,Missing or invalid payment pair,Exclude pair from collection and recovery,"(3575385, None)",None
+billing_records,250,Exact duplicate,Discard duplicate,"{'feeder_name': 'Cement Feeder', 'month': '2025-11', 'tariff_category': 'Industrial', 'amount_billed_rs': '7206025', 'amount_paid_rs': '6549782'}",Retained CSV line 202
+billing_records,254,Feeder alias or formatting,Link to register ID,ASSEMBLY FEEDER,F19 Assembly Feeder
+billing_records,256,Feeder alias or formatting,Link to register ID,Old Bazaar Feeder  ,F04 Old Bazaar Feeder
+billing_records,260,Feeder alias or formatting,Link to register ID,GREENFIELD FEEDER,F23 Greenfield Feeder
+billing_records,267,Feeder alias or formatting,Link to register ID,Maple Fdr,F25 Maple Feeder
+billing_records,274,Feeder alias or formatting,Link to register ID,Garden-Feeder,F10 Garden Feeder
+billing_records,289,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,308,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,310,Feeder alias or formatting,Link to register ID,Library,F02 Library Feeder
+billing_records,317,Feeder alias or formatting,Link to register ID,Textile Fdr,F12 Textile Feeder
+billing_records,323,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,324,Feeder alias or formatting,Link to register ID,Lakeside Fdr,F22 Lakeside Feeder
+billing_records,324,Tariff name,Standardize tariff,Dom.,Domestic
+billing_records,326,Missing or invalid payment pair,Exclude pair from collection and recovery,"(6351210, None)",None
+billing_records,338,Tariff name,Standardize tariff,COMMERCIAL,Commercial
+billing_records,341,Feeder alias or formatting,Link to register ID,OLD BAZAAR FEEDER,F04 Old Bazaar Feeder
+billing_records,349,Exact duplicate,Discard duplicate,"{'feeder_name': 'Foundry Feeder', 'month': '2025-08', 'tariff_category': 'Industrial', 'amount_billed_rs': '14770195', 'amount_paid_rs': '14545449'}",Retained CSV line 153
+billing_records,350,Exact duplicate,Discard duplicate,"{'feeder_name': 'Textile Fdr', 'month': '2025-01', 'tariff_category': 'Commercial', 'amount_billed_rs': '1586792', 'amount_paid_rs': '1395207'}",Retained CSV line 317
+billing_records,356,Feeder alias or formatting,Link to register ID,Tubewell Feeder  ,F34 Tubewell Feeder
+billing_records,361,Feeder alias or formatting,Link to register ID,Cold Store Fdr,F20 Cold Store Feeder
+billing_records,362,Feeder alias or formatting,Link to register ID,OLD BAZAAR FEEDER,F04 Old Bazaar Feeder
+billing_records,365,Feeder alias or formatting,Link to register ID,Chemical,F18 Chemical Feeder
+billing_records,366,Missing or invalid payment pair,Exclude pair from collection and recovery,"(4715389, None)",None
+billing_records,371,Feeder alias or formatting,Link to register ID,Textile-Feeder,F12 Textile Feeder
+billing_records,388,Exact duplicate,Discard duplicate,"{'feeder_name': 'Fountain Feeder', 'month': '2025-05', 'tariff_category': 'Commercial', 'amount_billed_rs': '8535841', 'amount_paid_rs': '7225334'}",Retained CSV line 86
+billing_records,391,Missing or invalid payment pair,Exclude pair from collection and recovery,"(1828921, None)",None
+billing_records,414,Tariff name,Standardize tariff,Dom.,Domestic
+billing_records,416,Feeder alias or formatting,Link to register ID,Hillview-Feeder,F21 Hillview Feeder
+billing_records,420,Exact duplicate,Discard duplicate,"{'feeder_name': 'City Park Feeder', 'month': '2025-05', 'tariff_category': 'Commercial', 'amount_billed_rs': '10172894', 'amount_paid_rs': '8782279'}",Retained CSV line 70
+billing_records,425,Feeder alias or formatting,Link to register ID,Assembly-Feeder,F19 Assembly Feeder
+billing_records,438,Feeder alias or formatting,Link to register ID,Foundry Feeder  ,F11 Foundry Feeder
+billing_records,459,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,489,Tariff name,Standardize tariff,Dom.,Domestic
+billing_records,501,Feeder alias or formatting,Link to register ID,Brick-Kiln-Feeder,F35 Brick Kiln Feeder
+billing_records,502,Feeder alias or formatting,Link to register ID,Cement Feeder  ,F13 Cement Feeder
+billing_records,512,Exact duplicate,Discard duplicate,"{'feeder_name': 'Stadium Feeder', 'month': '2025-06', 'tariff_category': 'Domestic', 'amount_billed_rs': '8110021', 'amount_paid_rs': '7113279'}",Retained CSV line 437
+billing_records,513,Missing or invalid payment pair,Exclude pair from collection and recovery,"(3009143, None)",None
+billing_records,530,Feeder alias or formatting,Link to register ID,Cold Store Feeder  ,F20 Cold Store Feeder
+billing_records,533,Feeder alias or formatting,Link to register ID,MANGO GROVE FEEDER,F40 Mango Grove Feeder
+billing_records,546,Feeder alias or formatting,Link to register ID,Pinewood Fdr,F30 Pinewood Feeder
+billing_records,550,Feeder alias or formatting,Link to register ID,Stadium Feeder  ,F09 Stadium Feeder
+billing_records,550,Tariff name,Standardize tariff,Dom.,Domestic
+billing_records,555,Exact duplicate,Discard duplicate,"{'feeder_name': 'Sunrise Feeder', 'month': '2025-11', 'tariff_category': 'Commercial', 'amount_billed_rs': '2218831', 'amount_paid_rs': '2117275'}",Retained CSV line 510
+billing_records,558,Feeder alias or formatting,Link to register ID,greenfield feeder,F23 Greenfield Feeder
+billing_records,574,Feeder alias or formatting,Link to register ID,Assembly Feeder  ,F19 Assembly Feeder
+billing_records,575,Feeder alias or formatting,Link to register ID,Chemical-Feeder,F18 Chemical Feeder
+billing_records,598,Feeder alias or formatting,Link to register ID,Brick-Kiln-Feeder,F35 Brick Kiln Feeder
+billing_records,606,Tariff name,Standardize tariff,COMMERCIAL,Commercial
+billing_records,608,Tariff name,Standardize tariff,industrial,Industrial
+billing_records,620,Feeder alias or formatting,Link to register ID,Garden Fdr,F10 Garden Feeder
+billing_records,627,Tariff name,Standardize tariff,domestic,Domestic
+billing_records,632,Feeder alias or formatting,Link to register ID,WELL SIDE FEEDER,F36 Well Side Feeder
+billing_records,636,Feeder alias or formatting,Link to register ID,Cement Feeder  ,F13 Cement Feeder
+billing_records,641,Feeder alias or formatting,Link to register ID,Tubewell Fdr,F34 Tubewell Feeder
+billing_records,643,Feeder alias or formatting,Link to register ID,windmill feeder,F32 Windmill Feeder
+billing_records,645,Missing or invalid payment pair,Exclude pair from collection and recovery,"(1025114, None)",None
+billing_records,660,Feeder alias or formatting,Link to register ID,Court-Road-Feeder,F07 Court Road Feeder
+billing_records,663,Feeder alias or formatting,Link to register ID,Museum Feeder  ,F03 Museum Feeder
+billing_records,664,Feeder alias or formatting,Link to register ID,Windmill Feeder  ,F32 Windmill Feeder
+billing_records,665,Missing or invalid payment pair,Exclude pair from collection and recovery,"(7559774, None)",None
+billing_records,679,Feeder alias or formatting,Link to register ID,Well Side Feeder  ,F36 Well Side Feeder
+billing_records,688,Feeder alias or formatting,Link to register ID,Harvest-Feeder,F33 Harvest Feeder
+billing_records,698,Tariff name,Standardize tariff,domestic,Domestic
+billing_records,701,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,708,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,715,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,717,Exact duplicate,Discard duplicate,"{'feeder_name': 'Maple Feeder', 'month': '2025-09', 'tariff_category': 'Dom.', 'amount_billed_rs': '2278274', 'amount_paid_rs': '1759836'}",Retained CSV line 414
+billing_records,719,Feeder alias or formatting,Link to register ID,packaging feeder,F17 Packaging Feeder
+billing_records,725,Feeder alias or formatting,Link to register ID,harvest feeder,F33 Harvest Feeder
+billing_records,734,Exact duplicate,Discard duplicate,"{'feeder_name': 'Heritage Feeder', 'month': '2025-12', 'tariff_category': 'Commercial', 'amount_billed_rs': '4036448', 'amount_paid_rs': '3569014'}",Retained CSV line 289
+billing_records,741,Exact duplicate,Discard duplicate,"{'feeder_name': 'Packaging Feeder', 'month': '2025-08', 'tariff_category': 'Domestic', 'amount_billed_rs': '1419880', 'amount_paid_rs': '1165317'}",Retained CSV line 474
+billing_records,748,Feeder alias or formatting,Link to register ID,OLD BAZAAR FEEDER,F04 Old Bazaar Feeder
+billing_records,748,Missing or invalid payment pair,Exclude pair from collection and recovery,"(1815513, None)",None
+billing_records,749,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,750,Exact duplicate,Discard duplicate,"{'feeder_name': 'Hillview Feeder', 'month': '2025-12', 'tariff_category': 'domestic', 'amount_billed_rs': '6461191', 'amount_paid_rs': '5789287'}",Retained CSV line 698
+billing_records,757,Feeder alias or formatting,Link to register ID,Cold Store Fdr,F20 Cold Store Feeder
+billing_records,766,Tariff name,Standardize tariff,DOMESTIC,Domestic
+billing_records,770,Feeder alias or formatting,Link to register ID,Museum Fdr,F03 Museum Feeder
+billing_records,787,Exact duplicate,Discard duplicate,"{'feeder_name': 'Packaging Feeder', 'month': '2025-07', 'tariff_category': 'industrial', 'amount_billed_rs': '12941384', 'amount_paid_rs': '11116238'}",Retained CSV line 608
+billing_records,794,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,802,Feeder alias or formatting,Link to register ID,Chemical Feeder  ,F18 Chemical Feeder
+billing_records,812,Exact duplicate,Discard duplicate,"{'feeder_name': 'Pasture Feeder', 'month': '2025-08', 'tariff_category': 'Domestic', 'amount_billed_rs': '3488542', 'amount_paid_rs': '3272386'}",Retained CSV line 347
+billing_records,823,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,824,Exact duplicate,Discard duplicate,"{'feeder_name': 'Riverside Feeder', 'month': '2025-05', 'tariff_category': 'Commercial', 'amount_billed_rs': '1560065', 'amount_paid_rs': '1448487'}",Retained CSV line 609
+billing_records,838,Feeder alias or formatting,Link to register ID,RIVERSIDE FEEDER,F27 Riverside Feeder
+billing_records,839,Feeder alias or formatting,Link to register ID,New Valley Feeder  ,F28 Valley Feeder
+billing_records,852,Tariff name,Standardize tariff,COMMERCIAL,Commercial
+billing_records,856,Exact duplicate,Discard duplicate,"{'feeder_name': 'pasture feeder', 'month': '2025-01', 'tariff_category': 'Agricultural', 'amount_billed_rs': '1409570', 'amount_paid_rs': '1351698'}",Retained CSV line 66
+billing_records,861,Feeder alias or formatting,Link to register ID,Harvest,F33 Harvest Feeder
+billing_records,864,Feeder alias or formatting,Link to register ID,court road feeder,F07 Court Road Feeder
+billing_records,866,Feeder alias or formatting,Link to register ID,Museum Fdr,F03 Museum Feeder
+billing_records,867,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,868,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,869,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,876,Tariff name,Standardize tariff,Dom.,Domestic
+billing_records,885,Missing or invalid payment pair,Exclude pair from collection and recovery,"(5239210, None)",None
+billing_records,886,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,887,Exact duplicate,Discard duplicate,"{'feeder_name': 'Packaging Feeder', 'month': '2025-03', 'tariff_category': 'Commercial', 'amount_billed_rs': '2119479', 'amount_paid_rs': '1796419'}",Retained CSV line 730
+billing_records,888,Feeder alias or formatting,Link to register ID,foundry feeder,F11 Foundry Feeder
+billing_records,900,Feeder alias or formatting,Link to register ID,Orchard-Feeder,F26 Orchard Feeder
+billing_records,901,Feeder alias or formatting,Link to register ID,LAKESIDE FEEDER,F22 Lakeside Feeder
+billing_records,902,Missing or invalid payment pair,Exclude pair from collection and recovery,"(2454413, None)",None
+billing_records,911,Exact duplicate,Discard duplicate,"{'feeder_name': 'Foundry Feeder', 'month': '2025-02', 'tariff_category': 'Commercial', 'amount_billed_rs': '2553671', 'amount_paid_rs': '2400686'}",Retained CSV line 731
+billing_records,916,Feeder alias or formatting,Link to register ID,Museum,F03 Museum Feeder
+billing_records,931,Missing or invalid payment pair,Exclude pair from collection and recovery,"(1740083, None)",None
+billing_records,935,Feeder alias or formatting,Link to register ID,Windmill,F32 Windmill Feeder
+billing_records,937,Feeder alias or formatting,Link to register ID,pasture feeder,F37 Pasture Feeder
+billing_records,939,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+billing_records,945,Tariff name,Standardize tariff,agricultural,Agricultural
+billing_records,952,Feeder alias or formatting,Link to register ID,Museum Feeder  ,F03 Museum Feeder
+billing_records,953,Exact duplicate,Discard duplicate,"{'feeder_name': 'Steel Yard Feeder', 'month': '2025-01', 'tariff_category': 'Domestic', 'amount_billed_rs': '639427', 'amount_paid_rs': '615658'}",Retained CSV line 160
+billing_records,958,Missing or invalid payment pair,Exclude pair from collection and recovery,"(4067103, None)",None
+billing_records,959,Feeder alias or formatting,Link to register ID,Sunrise,F24 Sunrise Feeder
+billing_records,960,Tariff name,Standardize tariff,DOMESTIC,Domestic
+billing_records,984,Feeder alias or formatting,Link to register ID,Cement,F13 Cement Feeder
+billing_records,988,Feeder alias or formatting,Link to register ID,CITY PARK FEEDER,F05 City Park Feeder
+billing_records,991,Exact duplicate,Discard duplicate,"{'feeder_name': 'Packaging Feeder', 'month': '2025-05', 'tariff_category': 'Domestic', 'amount_billed_rs': '1179204', 'amount_paid_rs': '1038645'}",Retained CSV line 600
+billing_records,1001,Feeder alias or formatting,Link to register ID,MANGO GROVE FEEDER,F40 Mango Grove Feeder
+billing_records,1003,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,1008,Exact duplicate,Discard duplicate,"{'feeder_name': 'Fountain Feeder', 'month': '2025-11', 'tariff_category': 'Domestic', 'amount_billed_rs': '5166260', 'amount_paid_rs': '4352748'}",Retained CSV line 695
+billing_records,1010,Feeder alias or formatting,Link to register ID,Station Feeder  ,F06 Station Feeder
+billing_records,1026,Tariff name,Standardize tariff,agricultural,Agricultural
+billing_records,1029,Feeder alias or formatting,Link to register ID,textile feeder,F12 Textile Feeder
+billing_records,1034,Feeder alias or formatting,Link to register ID,Valley Feeder  ,F28 Valley Feeder
+billing_records,1038,Exact duplicate,Discard duplicate,"{'feeder_name': 'Cold Store Feeder', 'month': '2025-11', 'tariff_category': 'Commercial', 'amount_billed_rs': '2004453', 'amount_paid_rs': '1847727'}",Retained CSV line 325
+billing_records,1039,Feeder alias or formatting,Link to register ID,COLD STORE FEEDER,F20 Cold Store Feeder
+billing_records,1039,Tariff name,Standardize tariff,domestic,Domestic
+billing_records,1050,Feeder alias or formatting,Link to register ID,Library-Feeder,F02 Library Feeder
+billing_records,1056,Exact duplicate,Discard duplicate,"{'feeder_name': 'Warehouse Feeder', 'month': '2025-09', 'tariff_category': 'Industrial', 'amount_billed_rs': '10641581', 'amount_paid_rs': '9783683'}",Retained CSV line 942
+billing_records,1066,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+billing_records,1069,Exact duplicate,Discard duplicate,"{'feeder_name': 'Pinewood Feeder', 'month': '2025-06', 'tariff_category': 'Commercial', 'amount_billed_rs': '2523344', 'amount_paid_rs': '1763658'}",Retained CSV line 592
+billing_records,1094,Tariff name,Standardize tariff,industrial,Industrial
+billing_records,1100,Feeder alias or formatting,Link to register ID,Steel Yard Fdr,F16 Steel Yard Feeder
+energy_records,6,Peak exceeds estimated capacity,Retain loading warning,882.0,1.0888888888888888
+energy_records,9,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+energy_records,20,Load unit,Convert to kW,0.593,593.0
+energy_records,21,Energy unit,Convert to kWh,"('361.683', '301.285')","(361683.0, 301285.0)"
+energy_records,21,Feeder alias or formatting,Link to register ID,LIBRARY FEEDER,F02 Library Feeder
+energy_records,22,Memo meter bias,Divide supplied kWh by 1.14,291384.0,255600.00000000003
+energy_records,27,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+energy_records,28,Memo meter bias,Divide supplied kWh by 1.14,308253.0,270397.36842105264
+energy_records,30,Memo meter bias,Divide supplied kWh by 1.14,214192.0,187887.71929824562
+energy_records,34,Energy unit,Convert to kWh,"('441.935', '400.946')","(441935.0, 400946.0)"
+energy_records,35,Feeder alias or formatting,Link to register ID,Meadow Feeder  ,F29 Meadow Feeder
+energy_records,37,Feeder alias or formatting,Link to register ID,cold store feeder,F20 Cold Store Feeder
+energy_records,42,Incomplete energy pair,Exclude pair from loss measures,"(292633.0, None)",None
+energy_records,47,Feeder alias or formatting,Link to register ID,Packaging Feeder  ,F17 Packaging Feeder
+energy_records,54,Energy unit,Convert to kWh,"('207.206', '156.42')","(207206.0, 156420.0)"
+energy_records,58,Impossible energy pair,Exclude pair from loss measures,"(208857.0, 234274.0)",None
+energy_records,59,Feeder alias or formatting,Link to register ID,Packaging,F17 Packaging Feeder
+energy_records,60,Peak exceeds estimated capacity,Retain loading warning,1182.0,1.0102564102564102
+energy_records,61,Energy unit,Convert to kWh,"('282.027', '267.785')","(282027.0, 267785.0)"
+energy_records,63,Loss of at least 30%,Retain loss warning,"(225544.0, 155762.0)",0.3093941758592559
+energy_records,65,Incomplete energy pair,Exclude pair from loss measures,"(None, 239988.0)",None
+energy_records,66,Identical readings across different months,Retain and flag for field verification,2025-12,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,68,Loss of at least 30%,Retain loss warning,"(96559.0, 65595.0)",0.32067440632152366
+energy_records,71,Energy unit,Convert to kWh,"('120.971', '112.147')","(120971.0, 112147.0)"
+energy_records,72,Memo meter bias,Divide supplied kWh by 1.14,180131.0,158009.64912280702
+energy_records,75,Loss of at least 30%,Retain loss warning,"(269731.0, 188639.0)",0.3006402675257942
+energy_records,76,Loss of at least 30%,Retain loss warning,"(290132.4561403509, 200404.0)",0.3092672130998848
+energy_records,76,Memo meter bias,Divide supplied kWh by 1.14,330751.0,290132.4561403509
+energy_records,77,Feeder alias or formatting,Link to register ID,Garden Fdr,F10 Garden Feeder
+energy_records,79,Memo meter bias,Divide supplied kWh by 1.14,265338.0,232752.6315789474
+energy_records,80,Memo meter bias,Divide supplied kWh by 1.14,297001.0,260527.19298245615
+energy_records,82,Incomplete energy pair,Exclude pair from loss measures,"(None, 342639.0)",None
+energy_records,83,Feeder alias or formatting,Link to register ID,museum feeder,F03 Museum Feeder
+energy_records,84,Loss of at least 30%,Retain loss warning,"(113204.0, 75472.0)",0.33330977703968057
+energy_records,87,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+energy_records,87,Impossible energy pair,Exclude pair from loss measures,"(289859.0, 339307.0)",None
+energy_records,90,Energy unit,Convert to kWh,"('303.652', '214.837')","(303652.0, 214837.0)"
+energy_records,90,Peak exceeds estimated capacity,Retain loading warning,867.0,1.0140350877192983
+energy_records,91,Feeder alias or formatting,Link to register ID,Fountain-Feeder,F08 Fountain Feeder
+energy_records,93,Energy unit,Convert to kWh,"('260.103', '226.691')","(260103.0, 226691.0)"
+energy_records,94,Memo meter bias,Divide supplied kWh by 1.14,112857.0,98997.36842105264
+energy_records,96,Peak exceeds estimated capacity,Retain loading warning,1227.0,1.0487179487179488
+energy_records,98,Memo meter bias,Divide supplied kWh by 1.14,395021.0,346509.649122807
+energy_records,99,Loss of at least 30%,Retain loss warning,"(310401.0, 216509.0)",0.30248613889774845
+energy_records,105,Loss of at least 30%,Retain loss warning,"(230892.0, 159564.0)",0.3089236526168079
+energy_records,115,Loss of at least 30%,Retain loss warning,"(159322.0, 100314.0)",0.3703694405041362
+energy_records,119,Feeder alias or formatting,Link to register ID,Well-Side-Feeder,F36 Well Side Feeder
+energy_records,119,Memo meter bias,Divide supplied kWh by 1.14,392410.0,344219.29824561405
+energy_records,120,Memo meter bias,Divide supplied kWh by 1.14,235526.0,206601.75438596492
+energy_records,121,Missing or invalid peak,Leave loading unknown,None,None
+energy_records,124,Incomplete energy pair,Exclude pair from loss measures,"(None, 290141.0)",None
+energy_records,126,Memo meter bias,Divide supplied kWh by 1.14,82806.0,72636.84210526316
+energy_records,127,Identical readings across different months,Retain and flag for field verification,2025-06,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,128,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+energy_records,129,Incomplete energy pair,Exclude pair from loss measures,"(None, 294361.0)",None
+energy_records,130,Energy unit,Convert to kWh,"('322.036', '309.789')","(322036.0, 309789.0)"
+energy_records,131,Load unit,Convert to kW,0.731,731.0
+energy_records,135,Loss of at least 30%,Retain loss warning,"(149019.0, 94832.0)",0.3636247726799938
+energy_records,139,Load unit,Convert to kW,1.254,1254.0
+energy_records,141,Energy unit,Convert to kWh,"('205.85', '145.454')","(205850.0, 145454.0)"
+energy_records,143,Memo meter bias,Divide supplied kWh by 1.14,195251.0,171272.80701754388
+energy_records,146,Energy unit,Convert to kWh,"('142.334', '98.625')","(142334.0, 98625.0)"
+energy_records,146,Loss of at least 30%,Retain loss warning,"(142334.0, 98625.0)",0.3070875546250369
+energy_records,147,Energy unit,Convert to kWh,"('221.167', '206.787')","(221167.0, 206787.0)"
+energy_records,149,Feeder alias or formatting,Link to register ID,Warehouse,F14 Warehouse Feeder
+energy_records,151,Identical readings across different months,Retain and flag for field verification,2025-08,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,155,Load unit,Convert to kW,0.543,543.0
+energy_records,156,Memo meter bias,Divide supplied kWh by 1.14,92381.0,81035.9649122807
+energy_records,160,Load unit,Convert to kW,0.987,987.0
+energy_records,168,Missing or invalid peak,Leave loading unknown,None,None
+energy_records,170,Memo meter bias,Divide supplied kWh by 1.14,167266.0,146724.5614035088
+energy_records,172,Memo meter bias,Divide supplied kWh by 1.14,328237.0,287927.1929824562
+energy_records,173,Load unit,Convert to kW,0.904,904.0
+energy_records,173,Loss of at least 30%,Retain loss warning,"(339552.0, 237143.0)",0.30160034398265956
+energy_records,175,Peak exceeds estimated capacity,Retain loading warning,850.0,1.0493827160493827
+energy_records,176,Feeder alias or formatting,Link to register ID,CHEMICAL FEEDER,F18 Chemical Feeder
+energy_records,178,Energy unit,Convert to kWh,"('181.232', '156.991')","(181232.0, 156991.0)"
+energy_records,178,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+energy_records,182,Impossible energy pair,Exclude pair from loss measures,"(-207584.0, 144469.0)",None
+energy_records,184,Energy unit,Convert to kWh,"('321.423', '232.756')","(321423.0, 232756.0)"
+energy_records,185,Energy unit,Convert to kWh,"('309.044', '293.242')","(309044.0, 293242.0)"
+energy_records,186,Missing or invalid peak,Leave loading unknown,None,None
+energy_records,188,Loss of at least 30%,Retain loss warning,"(99517.0, 64886.0)",0.34799079554247014
+energy_records,189,Energy unit,Convert to kWh,"('234.587', '159.594')","(234587.0, 159594.0)"
+energy_records,189,Loss of at least 30%,Retain loss warning,"(234587.0, 159594.0)",0.31968097123881545
+energy_records,190,Loss of at least 30%,Retain loss warning,"(236383.33333333334, 164392.0)",0.3045533385038427
+energy_records,190,Memo meter bias,Divide supplied kWh by 1.14,269477.0,236383.33333333334
+energy_records,191,Energy unit,Convert to kWh,"('236.693', '203.436')","(236693.0, 203436.0)"
+energy_records,194,Loss of at least 30%,Retain loss warning,"(205323.68421052632, 138869.0)",0.32365815208336
+energy_records,194,Memo meter bias,Divide supplied kWh by 1.14,234069.0,205323.68421052632
+energy_records,195,Impossible energy pair,Exclude pair from loss measures,"(394727.0, 463574.0)",None
+energy_records,199,Loss of at least 30%,Retain loss warning,"(104222.0, 67359.0)",0.3536969161981156
+energy_records,200,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+energy_records,203,Feeder alias or formatting,Link to register ID,dry port feeder,F15 Dry Port Feeder
+energy_records,204,Loss of at least 30%,Retain loss warning,"(108574.0, 70177.0)",0.3536482030688747
+energy_records,205,Energy unit,Convert to kWh,"('125.401', '83.646')","(125401.0, 83646.0)"
+energy_records,205,Loss of at least 30%,Retain loss warning,"(125401.0, 83646.0)",0.3329718263809699
+energy_records,206,Loss of at least 30%,Retain loss warning,"(208197.0, 144230.0)",0.3072426595964399
+energy_records,207,Feeder alias or formatting,Link to register ID,GREENFIELD FEEDER,F23 Greenfield Feeder
+energy_records,213,Energy unit,Convert to kWh,"('483.309', '357.091')","(483309.0, 357091.0)"
+energy_records,214,Loss of at least 30%,Retain loss warning,"(255848.2456140351, 178096.0)",0.30389985840016187
+energy_records,214,Memo meter bias,Divide supplied kWh by 1.14,291667.0,255848.2456140351
+energy_records,215,Energy unit,Convert to kWh,"('223.512', '210.692')","(223512.0, 210692.0)"
+energy_records,217,Memo meter bias,Divide supplied kWh by 1.14,324042.0,284247.36842105264
+energy_records,224,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+energy_records,231,Identical readings across different months,Retain and flag for field verification,2025-05,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,233,Energy unit,Convert to kWh,"('311.589', '239.208')","(311589.0, 239208.0)"
+energy_records,234,Energy unit,Convert to kWh,"('138.97', '118.537')","(138970.0, 118537.0)"
+energy_records,234,Feeder alias or formatting,Link to register ID,Valley-Feeder,F28 Valley Feeder
+energy_records,236,Plant closed for maintenance,Retain documented low demand,128017.0,128017.0
+energy_records,242,Energy unit,Convert to kWh,"('244.214', '182.579')","(244214.0, 182579.0)"
+energy_records,245,Feeder alias or formatting,Link to register ID,Barrage,F38 Barrage Feeder
+energy_records,245,Load unit,Convert to kW,0.564,564.0
+energy_records,247,Exact duplicate,Discard duplicate,"{'feeder_name': 'Assembly Feeder', 'month': '2025-10', 'energy_supplied': '349632', 'energy_billed': '288679', 'energy_unit': 'kWh', 'peak_load': '930', 'load_unit': 'kW'}",Retained CSV line 222
+energy_records,248,Loss of at least 30%,Retain loss warning,"(200717.54385964913, 137601.0)",0.31445454465994815
+energy_records,248,Memo meter bias,Divide supplied kWh by 1.14,228818.0,200717.54385964913
+energy_records,250,Loss of at least 30%,Retain loss warning,"(247525.43859649124, 169371.0)",0.3157430567122288
+energy_records,250,Memo meter bias,Divide supplied kWh by 1.14,282179.0,247525.43859649124
+energy_records,254,Energy unit,Convert to kWh,"('493.215', '418.498')","(493215.0, 418498.0)"
+energy_records,256,Memo meter bias,Divide supplied kWh by 1.14,307485.0,269723.68421052635
+energy_records,259,Loss of at least 30%,Retain loss warning,"(107330.0, 74590.0)",0.3050405292089816
+energy_records,262,Loss of at least 30%,Retain loss warning,"(99862.0, 65886.0)",0.34022951673309165
+energy_records,264,Impossible energy pair,Exclude pair from loss measures,"(276946.0, 337230.0)",None
+energy_records,265,Feeder alias or formatting,Link to register ID,Foundry Fdr,F11 Foundry Feeder
+energy_records,269,Feeder alias or formatting,Link to register ID,Maple,F25 Maple Feeder
+energy_records,269,Loss of at least 30%,Retain loss warning,"(109371.0, 72102.0)",0.34075760484954876
+energy_records,271,Exact duplicate,Discard duplicate,"{'feeder_name': 'Foundry Feeder', 'month': '2025-11', 'energy_supplied': '333199', 'energy_billed': '289994', 'energy_unit': 'kWh', 'peak_load': '924', 'load_unit': 'kW'}",Retained CSV line 16
+energy_records,273,Incomplete energy pair,Exclude pair from loss measures,"(None, 114507.0)",None
+energy_records,274,Peak exceeds estimated capacity,Retain loading warning,462.0,1.0266666666666666
+energy_records,277,Identical readings across different months,Retain and flag for field verification,2025-10,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,278,Peak exceeds estimated capacity,Retain loading warning,1130.0,1.0462962962962963
+energy_records,280,Memo meter bias,Divide supplied kWh by 1.14,227195.0,199293.85964912284
+energy_records,282,Impossible energy pair,Exclude pair from loss measures,"(149797.0, 187136.0)",None
+energy_records,283,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+energy_records,283,Load unit,Convert to kW,0.587,587.0
+energy_records,284,Feeder alias or formatting,Link to register ID,Well Side,F36 Well Side Feeder
+energy_records,284,Load unit,Convert to kW,0.881,881.0
+energy_records,286,Loss of at least 30%,Retain loss warning,"(250728.0, 171415.0)",0.31633084458058136
+energy_records,287,Load unit,Convert to kW,0.791,791.0
+energy_records,288,Exact duplicate,Discard duplicate,"{'feeder_name': 'Steel Yard Feeder', 'month': '2025-01', 'energy_supplied': '208940', 'energy_billed': '190815', 'energy_unit': 'kWh', 'peak_load': '578', 'load_unit': 'kW'}",Retained CSV line 95
+energy_records,292,Load unit,Convert to kW,1.077,1077.0
+energy_records,294,Exact duplicate,Discard duplicate,"{'feeder_name': 'Stonebridge Feeder', 'month': '2025-04', 'energy_supplied': '301875', 'energy_billed': '222982', 'energy_unit': 'kWh', 'peak_load': '815', 'load_unit': 'kW'}",Retained CSV line 19
+energy_records,298,Memo meter bias,Divide supplied kWh by 1.14,242531.0,212746.4912280702
+energy_records,300,Peak exceeds estimated capacity,Retain loading warning,1781.0,1.1471819645732688
+energy_records,301,Memo meter bias,Divide supplied kWh by 1.14,233858.0,205138.5964912281
+energy_records,302,Feeder alias or formatting,Link to register ID,fountain feeder,F08 Fountain Feeder
+energy_records,304,Memo meter bias,Divide supplied kWh by 1.14,291634.0,255819.29824561405
+energy_records,306,Memo meter bias,Divide supplied kWh by 1.14,268841.0,235825.43859649124
+energy_records,307,Identical readings across different months,Retain and flag for field verification,2025-07,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,308,Memo meter bias,Divide supplied kWh by 1.14,393585.0,345250.00000000006
+energy_records,309,Loss of at least 30%,Retain loss warning,"(297659.0, 198300.0)",0.3338014304959702
+energy_records,312,Energy unit,Convert to kWh,"('187.031', '135.828')","(187031.0, 135828.0)"
+energy_records,317,Load unit,Convert to kW,0.413,413.0
+energy_records,317,Loss of at least 30%,Retain loss warning,"(143330.0, 91492.0)",0.36166887602037256
+energy_records,321,Exact duplicate,Discard duplicate,"{'feeder_name': 'Lakeside Feeder', 'month': '2025-12', 'energy_supplied': '276157', 'energy_billed': '215724', 'energy_unit': 'kWh', 'peak_load': '764', 'load_unit': 'kW'}",Retained CSV line 66
+energy_records,322,Impossible energy pair,Exclude pair from loss measures,"(-268721.0, 192888.0)",None
+energy_records,324,Memo meter bias,Divide supplied kWh by 1.14,384693.0,337450.0
+energy_records,327,Peak exceeds estimated capacity,Retain loading warning,306.0,1.0461538461538462
+energy_records,329,Load unit,Convert to kW,0.778,778.0
+energy_records,333,Memo meter bias,Divide supplied kWh by 1.14,237748.0,208550.87719298247
+energy_records,334,Field note confirms partial supply,Exclude pair from loss measures,"(301812.0, 256331.0)",None
+energy_records,337,Peak exceeds estimated capacity,Retain loading warning,545.0,1.0092592592592593
+energy_records,338,Feeder alias or formatting,Link to register ID,Meadow-Feeder,F29 Meadow Feeder
+energy_records,341,Load unit,Convert to kW,1.213,1213.0
+energy_records,342,Exact duplicate,Discard duplicate,"{'feeder_name': 'Cold Store Feeder', 'month': '2025-05', 'energy_supplied': '358408', 'energy_billed': '311586', 'energy_unit': 'kWh', 'peak_load': '982', 'load_unit': 'kW'}",Retained CSV line 25
+energy_records,349,Load unit,Convert to kW,0.769,769.0
+energy_records,349,Loss of at least 30%,Retain loss warning,"(287994.0, 201086.0)",0.3017701757675507
+energy_records,351,Exact duplicate,Discard duplicate,"{'feeder_name': 'Packaging Feeder', 'month': '2025-04', 'energy_supplied': '323982', 'energy_billed': '283295', 'energy_unit': 'kWh', 'peak_load': '902', 'load_unit': 'kW'}",Retained CSV line 2
+energy_records,352,Feeder alias or formatting,Link to register ID,Brick Kiln,F35 Brick Kiln Feeder
+energy_records,353,Peak exceeds estimated capacity,Retain loading warning,454.0,1.008888888888889
+energy_records,356,Loss of at least 30%,Retain loss warning,"(91786.0, 62814.0)",0.31564726646765306
+energy_records,359,Energy unit,Convert to kWh,"('246.782', '239.378')","(246782.0, 239378.0)"
+energy_records,361,Memo meter bias,Divide supplied kWh by 1.14,84819.0,74402.63157894737
+energy_records,363,Feeder alias or formatting,Link to register ID,Brick Kiln Feeder  ,F35 Brick Kiln Feeder
+energy_records,363,Peak exceeds estimated capacity,Retain loading warning,309.0,1.0564102564102564
+energy_records,364,Energy unit,Convert to kWh,"('327.987', '262.79')","(327987.0, 262790.0)"
+energy_records,366,Peak exceeds estimated capacity,Retain loading warning,1193.0,1.0196581196581196
+energy_records,371,Load unit,Convert to kW,0.775,775.0
+energy_records,374,Memo meter bias,Divide supplied kWh by 1.14,353922.0,310457.89473684214
+energy_records,376,Feeder alias or formatting,Link to register ID,canal feeder,F31 Canal Feeder
+energy_records,376,Missing or invalid peak,Leave loading unknown,None,None
+energy_records,378,Load unit,Convert to kW,0.869,869.0
+energy_records,379,Identical readings across different months,Retain and flag for field verification,2025-09,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,381,Loss of at least 30%,Retain loss warning,"(96524.0, 64140.0)",0.3355020513033028
+energy_records,386,Energy unit,Convert to kWh,"('305.4', '271.262')","(305400.0, 271262.0)"
+energy_records,386,Peak exceeds estimated capacity,Retain loading warning,840.0,1.037037037037037
+energy_records,387,Load unit,Convert to kW,0.767,767.0
+energy_records,388,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+energy_records,390,Energy unit,Convert to kWh,"('244.073', '211.481')","(244073.0, 211481.0)"
+energy_records,390,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+energy_records,393,Feeder alias or formatting,Link to register ID,maple feeder,F25 Maple Feeder
+energy_records,393,Loss of at least 30%,Retain loss warning,"(114572.0, 77770.0)",0.321212861781238
+energy_records,394,Energy unit,Convert to kWh,"('269.784', '242.276')","(269784.0, 242276.0)"
+energy_records,394,Feeder alias or formatting,Link to register ID,Orchard-Feeder,F26 Orchard Feeder
+energy_records,402,Identical readings across different months,Retain and flag for field verification,2025-11,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,404,Memo meter bias,Divide supplied kWh by 1.14,235591.0,206658.77192982458
+energy_records,405,Energy unit,Convert to kWh,"('232.532', '169.999')","(232532.0, 169999.0)"
+energy_records,409,Exact duplicate,Discard duplicate,"{'feeder_name': 'Packaging Feeder', 'month': '2025-03', 'energy_supplied': '293656', 'energy_billed': '265087', 'energy_unit': 'kWh', 'peak_load': '803', 'load_unit': 'kW'}",Retained CSV line 279
+energy_records,414,Loss of at least 30%,Retain loss warning,"(121063.0, 81325.0)",0.32824232011432064
+energy_records,415,Memo meter bias,Divide supplied kWh by 1.14,310771.0,272606.1403508772
+energy_records,416,Memo meter bias,Divide supplied kWh by 1.14,301384.0,264371.9298245614
+energy_records,418,Memo meter bias,Divide supplied kWh by 1.14,293744.0,257670.17543859652
+energy_records,419,Memo meter bias,Divide supplied kWh by 1.14,314952.0,276273.68421052635
+energy_records,420,Loss of at least 30%,Retain loss warning,"(261370.0, 182363.0)",0.30228029230592646
+energy_records,421,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+energy_records,422,Loss of at least 30%,Retain loss warning,"(101713.0, 65989.0)",0.3512235407470038
+energy_records,424,Exact duplicate,Discard duplicate,"{'feeder_name': 'Well Side Feeder', 'month': '2025-01', 'energy_supplied': '275075', 'energy_billed': '196031', 'energy_unit': 'kWh', 'peak_load': '775', 'load_unit': 'kW'}",Retained CSV line 162
+energy_records,425,Loss of at least 30%,Retain loss warning,"(98066.0, 63644.0)",0.35100850447657705
+energy_records,431,Exact duplicate,Discard duplicate,"{'feeder_name': 'Meadow Feeder  ', 'month': '2025-04', 'energy_supplied': '397668', 'energy_billed': '289303', 'energy_unit': 'kWh', 'peak_load': '1082', 'load_unit': 'kW'}",Retained CSV line 35
+energy_records,432,Loss of at least 30%,Retain loss warning,"(279280.0, 192114.0)",0.31210971068461757
+energy_records,433,Exact duplicate,Discard duplicate,"{'feeder_name': 'Museum Feeder', 'month': '2025-02', 'energy_supplied': '260621', 'energy_billed': '213294', 'energy_unit': 'kWh', 'peak_load': '685', 'load_unit': 'kW'}",Retained CSV line 355
+energy_records,438,Feeder alias or formatting,Link to register ID,Textile,F12 Textile Feeder
+energy_records,439,Identical readings across different months,Retain and flag for field verification,2025-04,"['2025-12', '2025-06', '2025-08', '2025-05', '2025-10', '2025-07', '2025-09', '2025-11', '2025-04']"
+energy_records,442,Feeder alias or formatting,Link to register ID,ORCHARD FEEDER,F26 Orchard Feeder
+energy_records,444,Energy unit,Convert to kWh,"('333.896', '257.02')","(333896.0, 257019.99999999997)"
+energy_records,446,Energy unit,Convert to kWh,"('128.376', '118.991')","(128376.0, 118991.0)"
+energy_records,449,Loss of at least 30%,Retain loss warning,"(140896.0, 93646.0)",0.3353537360890302
+energy_records,451,Loss of at least 30%,Retain loss warning,"(235624.0, 164259.0)",0.30287661698298984
+energy_records,452,Loss of at least 30%,Retain loss warning,"(127194.0, 83543.0)",0.3431844269383776
+energy_records,459,Energy unit,Convert to kWh,"('312.193', '242.594')","(312193.0, 242594.0)"
+energy_records,459,Feeder alias or formatting,Link to register ID,Barrage-Feeder,F38 Barrage Feeder
+energy_records,461,Loss of at least 30%,Retain loss warning,"(98137.0, 64084.0)",0.34699450767804196
+energy_records,462,Memo meter bias,Divide supplied kWh by 1.14,314545.0,275916.6666666667
+energy_records,466,Feeder alias or formatting,Link to register ID,cold store feeder,F20 Cold Store Feeder
+energy_records,468,Feeder alias or formatting,Link to register ID,Orchard-Feeder,F26 Orchard Feeder
+energy_records,469,Energy unit,Convert to kWh,"('374.701', '328.172')","(374701.0, 328172.0)"
+energy_records,474,Loss of at least 30%,Retain loss warning,"(130425.0, 85466.0)",0.34471152003066896
+energy_records,475,Energy unit,Convert to kWh,"('361.851', '324.321')","(361851.0, 324321.0)"
+energy_records,475,Feeder alias or formatting,Link to register ID,Foundry Fdr,F11 Foundry Feeder
+energy_records,477,Exact duplicate,Discard duplicate,"{'feeder_name': 'Lakeside Feeder', 'month': '2025-03', 'energy_supplied': '233635', 'energy_billed': '175342', 'energy_unit': 'kWh', 'peak_load': '633', 'load_unit': 'kW'}",Retained CSV line 253
+energy_records,478,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+energy_records,480,Peak exceeds estimated capacity,Retain loading warning,312.0,1.0666666666666667
+energy_records,486,Feeder alias or formatting,Link to register ID,PASTURE FEEDER,F37 Pasture Feeder
+energy_records,486,Memo meter bias,Divide supplied kWh by 1.14,150654.0,132152.6315789474
+feeder_register,4,Capacity unit,Convert to kVA,1.575 MVA,1575.0
+feeder_register,11,Capacity unit,Convert to kVA,1.225 MVA,1225.0
+feeder_register,18,Capacity unit,Convert to kVA,1.7 MVA,1700.0
+feeder_register,25,Capacity unit,Convert to kVA,1.4 MVA,1400.0
+feeder_register,32,Capacity unit,Convert to kVA,0.925 MVA,925.0
+feeder_register,39,Capacity unit,Convert to kVA,1.425 MVA,1425.0
+field_notes,4,Documented rename,Register alias,Heritage Feeder,F07
+field_notes,5,Documented rename,Register alias,New Valley Feeder,F28
+outage_logs,6,Cause formatting,Standardize reported cause,Line fault ,Line fault
+outage_logs,9,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00008', '2025-03-18 14:03', '2025-03-18 10:55')",None
+outage_logs,15,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/05/2025 04:55,2025-05-05 04:55:00
+outage_logs,15,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/05/2025 05:27,2025-05-05 05:27:00
+outage_logs,16,Feeder alias or formatting,Link to register ID,Clocktower Fdr,F01 Clocktower Feeder
+outage_logs,21,Day-first timestamp,Parse start_time as DD/MM/YYYY,29/05/2025 11:55,2025-05-29 11:55:00
+outage_logs,21,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,29/05/2025 13:10,2025-05-29 13:10:00
+outage_logs,22,Feeder alias or formatting,Link to register ID,clocktower feeder,F01 Clocktower Feeder
+outage_logs,24,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/06/2025 18:45,2025-06-05 18:45:00
+outage_logs,24,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/06/2025 19:11,2025-06-05 19:11:00
+outage_logs,26,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00025', '2025-06-12 22:30', '')",None
+outage_logs,32,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/06/2025 09:25,2025-06-27 09:25:00
+outage_logs,32,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,27/06/2025 09:51,2025-06-27 09:51:00
+outage_logs,33,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00031', 'feeder_name': 'Clocktower Feeder', 'start_time': '27/06/2025 09:25', 'restoration_time': '27/06/2025 09:51', 'reported_cause': 'Transformer fault'}",Retained CSV line 32
+outage_logs,50,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/09/2025 13:55,2025-09-05 13:55:00
+outage_logs,50,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/09/2025 14:37,2025-09-05 14:37:00
+outage_logs,55,Feeder alias or formatting,Link to register ID,CLOCKTOWER FEEDER,F01 Clocktower Feeder
+outage_logs,56,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/10/2025 07:05,2025-10-24 07:05:00
+outage_logs,56,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/10/2025 08:41,2025-10-24 08:41:00
+outage_logs,56,Feeder alias or formatting,Link to register ID,Clocktower Fdr,F01 Clocktower Feeder
+outage_logs,61,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00058', 'feeder_name': 'Clocktower Feeder', 'start_time': '2025-11-16 15:30', 'restoration_time': '2025-11-16 19:55', 'reported_cause': 'Storm'}",Retained CSV line 60
+outage_logs,63,Feeder alias or formatting,Link to register ID,CLOCKTOWER FEEDER,F01 Clocktower Feeder
+outage_logs,66,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,75,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00071', 'feeder_name': 'Library Feeder', 'start_time': '2025-04-17 15:45', 'restoration_time': '2025-04-17 16:15', 'reported_cause': 'Transformer fault'}",Retained CSV line 74
+outage_logs,86,Feeder alias or formatting,Link to register ID,LIBRARY FEEDER,F02 Library Feeder
+outage_logs,88,Day-first timestamp,Parse start_time as DD/MM/YYYY,17/08/2025 03:05,2025-08-17 03:05:00
+outage_logs,88,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,17/08/2025 03:57,2025-08-17 03:57:00
+outage_logs,94,Feeder alias or formatting,Link to register ID,LIBRARY FEEDER,F02 Library Feeder
+outage_logs,100,Feeder alias or formatting,Link to register ID,LIBRARY FEEDER,F02 Library Feeder
+outage_logs,106,Day-first timestamp,Parse start_time as DD/MM/YYYY,21/10/2025 16:30,2025-10-21 16:30:00
+outage_logs,106,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,21/10/2025 17:40,2025-10-21 17:40:00
+outage_logs,109,Feeder alias or formatting,Link to register ID,LIBRARY FEEDER,F02 Library Feeder
+outage_logs,115,Feeder alias or formatting,Link to register ID,Library Feeder  ,F02 Library Feeder
+outage_logs,120,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/02/2025 08:05,2025-02-22 08:05:00
+outage_logs,120,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/02/2025 08:48,2025-02-22 08:48:00
+outage_logs,120,Feeder alias or formatting,Link to register ID,Museum-Feeder,F03 Museum Feeder
+outage_logs,122,Cause formatting,Standardize reported cause,storm,Storm
+outage_logs,123,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00118', 'feeder_name': 'Museum Feeder', 'start_time': '2025-03-09 00:45', 'restoration_time': '2025-03-09 01:17', 'reported_cause': 'storm'}",Retained CSV line 122
+outage_logs,124,Day-first timestamp,Parse start_time as DD/MM/YYYY,09/03/2025 01:50,2025-03-09 01:50:00
+outage_logs,124,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,09/03/2025 02:43,2025-03-09 02:43:00
+outage_logs,132,Feeder alias or formatting,Link to register ID,Museum Fdr,F03 Museum Feeder
+outage_logs,133,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00128', '2025-07-10 21:15', '')",None
+outage_logs,140,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,141,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/09/2025 13:15,2025-09-24 13:15:00
+outage_logs,141,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/09/2025 13:46,2025-09-24 13:46:00
+outage_logs,147,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/11/2025 18:50,2025-11-22 18:50:00
+outage_logs,147,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/11/2025 19:30,2025-11-22 19:30:00
+outage_logs,153,Feeder alias or formatting,Link to register ID,Old Bazaar Feeder  ,F04 Old Bazaar Feeder
+outage_logs,156,Cause formatting,Standardize reported cause,Line fault ,Line fault
+outage_logs,161,Day-first timestamp,Parse start_time as DD/MM/YYYY,29/05/2025 07:20,2025-05-29 07:20:00
+outage_logs,161,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,29/05/2025 08:56,2025-05-29 08:56:00
+outage_logs,163,Feeder alias or formatting,Link to register ID,old bazaar feeder,F04 Old Bazaar Feeder
+outage_logs,165,Cause formatting,Standardize reported cause,PLANNED MAINTENANCE,Planned maintenance
+outage_logs,165,Feeder alias or formatting,Link to register ID,OLD BAZAAR FEEDER,F04 Old Bazaar Feeder
+outage_logs,171,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/09/2025 05:40,2025-09-24 05:40:00
+outage_logs,171,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/09/2025 06:47,2025-09-24 06:47:00
+outage_logs,173,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00167', 'feeder_name': 'Old Bazaar Feeder', 'start_time': '2025-10-27 02:05', 'restoration_time': '2025-10-27 02:35', 'reported_cause': 'Transformer fault'}",Retained CSV line 172
+outage_logs,176,Day-first timestamp,Parse start_time as DD/MM/YYYY,29/11/2025 02:55,2025-11-29 02:55:00
+outage_logs,176,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,29/11/2025 03:25,2025-11-29 03:25:00
+outage_logs,180,Day-first timestamp,Parse start_time as DD/MM/YYYY,18/02/2025 12:25,2025-02-18 12:25:00
+outage_logs,180,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,18/02/2025 13:26,2025-02-18 13:26:00
+outage_logs,181,Feeder alias or formatting,Link to register ID,City-Park-Feeder,F05 City Park Feeder
+outage_logs,182,Feeder alias or formatting,Link to register ID,City Park Feeder  ,F05 City Park Feeder
+outage_logs,183,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00176', 'feeder_name': 'City Park Feeder  ', 'start_time': '2025-03-19 11:40', 'restoration_time': '2025-03-19 12:23', 'reported_cause': 'Storm'}",Retained CSV line 182
+outage_logs,185,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/03/2025 07:55,2025-03-05 07:55:00
+outage_logs,185,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/03/2025 09:20,2025-03-05 09:20:00
+outage_logs,196,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00188', 'feeder_name': 'City Park Feeder', 'start_time': '2025-07-06 00:40', 'restoration_time': '2025-07-06 01:52', 'reported_cause': 'Line fault'}",Retained CSV line 195
+outage_logs,198,Feeder alias or formatting,Link to register ID,City-Park-Feeder,F05 City Park Feeder
+outage_logs,205,Cause formatting,Standardize reported cause,storm,Storm
+outage_logs,207,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00198', 'feeder_name': 'City Park Feeder', 'start_time': '2025-11-15 10:25', 'restoration_time': '2025-11-15 11:21', 'reported_cause': 'Storm'}",Retained CSV line 206
+outage_logs,209,Cause formatting,Standardize reported cause,storm,Storm
+outage_logs,214,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,214,Day-first timestamp,Parse start_time as DD/MM/YYYY,21/01/2025 16:15,2025-01-21 16:15:00
+outage_logs,214,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,21/01/2025 17:51,2025-01-21 17:51:00
+outage_logs,219,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/02/2025 20:20,2025-02-27 20:20:00
+outage_logs,219,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,28/02/2025 01:57,2025-02-28 01:57:00
+outage_logs,222,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/05/2025 20:35,2025-05-05 20:35:00
+outage_logs,222,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,06/05/2025 03:23,2025-05-06 03:23:00
+outage_logs,223,Day-first timestamp,Parse start_time as DD/MM/YYYY,28/05/2025 09:55,2025-05-28 09:55:00
+outage_logs,223,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,28/05/2025 10:15,2025-05-28 10:15:00
+outage_logs,225,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/06/2025 16:25,2025-06-07 16:25:00
+outage_logs,225,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/06/2025 17:03,2025-06-07 17:03:00
+outage_logs,225,Feeder alias or formatting,Link to register ID,Station Feeder  ,F06 Station Feeder
+outage_logs,232,Feeder alias or formatting,Link to register ID,station feeder,F06 Station Feeder
+outage_logs,242,Cause formatting,Standardize reported cause,Planned maintenance ,Planned maintenance
+outage_logs,242,Day-first timestamp,Parse start_time as DD/MM/YYYY,10/09/2025 19:10,2025-09-10 19:10:00
+outage_logs,242,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,10/09/2025 19:34,2025-09-10 19:34:00
+outage_logs,245,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,246,Feeder alias or formatting,Link to register ID,Station Feeder  ,F06 Station Feeder
+outage_logs,254,Day-first timestamp,Parse start_time as DD/MM/YYYY,02/01/2025 22:25,2025-01-02 22:25:00
+outage_logs,254,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/01/2025 22:54,2025-01-02 22:54:00
+outage_logs,256,Feeder alias or formatting,Link to register ID,Court Road Fdr,F07 Court Road Feeder
+outage_logs,260,Feeder alias or formatting,Link to register ID,Court Road,F07 Court Road Feeder
+outage_logs,261,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,264,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/04/2025 10:05,2025-04-05 10:05:00
+outage_logs,264,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/04/2025 11:25,2025-04-05 11:25:00
+outage_logs,272,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,273,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,274,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,275,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,275,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00266', '2025-08-24 11:40', '')",None
+outage_logs,276,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,277,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,277,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,278,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,279,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00269', 'feeder_name': 'Heritage Feeder', 'start_time': '2025-08-24 19:15', 'restoration_time': '2025-08-24 20:00', 'reported_cause': 'Planned maintenance'}",Retained CSV line 278
+outage_logs,280,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,281,Feeder alias or formatting,Link to register ID,Heritage-Feeder,F07 Court Road Feeder
+outage_logs,282,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,283,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,284,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,285,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,286,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,287,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,288,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,289,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,290,Feeder alias or formatting,Link to register ID,Heritage Feeder,F07 Court Road Feeder
+outage_logs,296,Feeder alias or formatting,Link to register ID,Fountain,F08 Fountain Feeder
+outage_logs,304,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/05/2025 16:25,2025-05-23 16:25:00
+outage_logs,304,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/05/2025 18:09,2025-05-23 18:09:00
+outage_logs,305,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/05/2025 21:55,2025-05-25 21:55:00
+outage_logs,305,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/05/2025 22:42,2025-05-25 22:42:00
+outage_logs,310,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00299', 'feeder_name': 'Fountain Feeder', 'start_time': '2025-06-20 14:40', 'restoration_time': '2025-06-20 17:47', 'reported_cause': 'Storm'}",Retained CSV line 309
+outage_logs,315,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/07/2025 09:25,2025-07-25 09:25:00
+outage_logs,315,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/07/2025 10:33,2025-07-25 10:33:00
+outage_logs,315,Feeder alias or formatting,Link to register ID,fountain feeder,F08 Fountain Feeder
+outage_logs,318,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/08/2025 11:00,2025-08-22 11:00:00
+outage_logs,318,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/08/2025 13:59,2025-08-22 13:59:00
+outage_logs,328,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/12/2025 05:20,2025-12-24 05:20:00
+outage_logs,328,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/12/2025 06:41,2025-12-24 06:41:00
+outage_logs,329,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00318', '2025-12-27 07:36', '2025-12-27 05:50')",None
+outage_logs,331,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00319', 'feeder_name': 'Fountain Feeder', 'start_time': '2025-12-18 09:50', 'restoration_time': '2025-12-18 10:39', 'reported_cause': 'Line fault'}",Retained CSV line 330
+outage_logs,340,Feeder alias or formatting,Link to register ID,Stadium,F09 Stadium Feeder
+outage_logs,342,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00329', 'feeder_name': 'Stadium Feeder', 'start_time': '2025-07-27 21:15', 'restoration_time': '2025-07-27 22:16', 'reported_cause': 'Line fault'}",Retained CSV line 341
+outage_logs,346,Day-first timestamp,Parse start_time as DD/MM/YYYY,08/07/2025 08:00,2025-07-08 08:00:00
+outage_logs,346,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,08/07/2025 10:22,2025-07-08 10:22:00
+outage_logs,347,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00333', 'feeder_name': 'Stadium Feeder', 'start_time': '08/07/2025 08:00', 'restoration_time': '08/07/2025 10:22', 'reported_cause': 'Transformer fault'}",Retained CSV line 346
+outage_logs,350,Day-first timestamp,Parse start_time as DD/MM/YYYY,10/07/2025 07:45,2025-07-10 07:45:00
+outage_logs,350,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,10/07/2025 09:11,2025-07-10 09:11:00
+outage_logs,350,Feeder alias or formatting,Link to register ID,Stadium,F09 Stadium Feeder
+outage_logs,363,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,363,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/01/2025 20:30,2025-01-05 20:30:00
+outage_logs,363,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/01/2025 20:54,2025-01-05 20:54:00
+outage_logs,364,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00349', 'feeder_name': 'Garden Feeder', 'start_time': '05/01/2025 20:30', 'restoration_time': '05/01/2025 20:54', 'reported_cause': 'TRANSFORMER FAULT'}",Retained CSV line 363
+outage_logs,369,Cause formatting,Standardize reported cause,planned maintenance,Planned maintenance
+outage_logs,369,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/02/2025 11:35,2025-02-05 11:35:00
+outage_logs,369,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/02/2025 12:50,2025-02-05 12:50:00
+outage_logs,381,Feeder alias or formatting,Link to register ID,Garden,F10 Garden Feeder
+outage_logs,383,Long positive outage,Retain duration warning,OUT00368,14.0
+outage_logs,386,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00370', 'feeder_name': 'Garden Feeder', 'start_time': '2025-06-28 18:40', 'restoration_time': '2025-06-28 20:18', 'reported_cause': 'Planned maintenance'}",Retained CSV line 385
+outage_logs,391,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/07/2025 13:50,2025-07-23 13:50:00
+outage_logs,391,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/07/2025 16:19,2025-07-23 16:19:00
+outage_logs,391,Feeder alias or formatting,Link to register ID,Garden Feeder  ,F10 Garden Feeder
+outage_logs,393,Day-first timestamp,Parse start_time as DD/MM/YYYY,08/07/2025 00:45,2025-07-08 00:45:00
+outage_logs,393,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,08/07/2025 01:55,2025-07-08 01:55:00
+outage_logs,395,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,400,Feeder alias or formatting,Link to register ID,Garden Fdr,F10 Garden Feeder
+outage_logs,402,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,403,Feeder alias or formatting,Link to register ID,Garden-Feeder,F10 Garden Feeder
+outage_logs,409,Cause formatting,Standardize reported cause,transformer fault,Transformer fault
+outage_logs,410,Day-first timestamp,Parse start_time as DD/MM/YYYY,06/02/2025 10:20,2025-02-06 10:20:00
+outage_logs,410,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,06/02/2025 11:27,2025-02-06 11:27:00
+outage_logs,420,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00403', 'feeder_name': 'Foundry Feeder', 'start_time': '2025-05-18 01:35', 'restoration_time': '2025-05-18 03:38', 'reported_cause': 'Storm'}",Retained CSV line 419
+outage_logs,425,Cause formatting,Standardize reported cause,PLANNED MAINTENANCE,Planned maintenance
+outage_logs,425,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/08/2025 04:40,2025-08-03 04:40:00
+outage_logs,425,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/08/2025 06:02,2025-08-03 06:02:00
+outage_logs,430,Feeder alias or formatting,Link to register ID,Foundry Fdr,F11 Foundry Feeder
+outage_logs,433,Cause formatting,Standardize reported cause,STORM,Storm
+outage_logs,434,Day-first timestamp,Parse start_time as DD/MM/YYYY,11/01/2025 07:15,2025-01-11 07:15:00
+outage_logs,434,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,11/01/2025 07:46,2025-01-11 07:46:00
+outage_logs,436,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/01/2025 03:20,2025-01-23 03:20:00
+outage_logs,436,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/01/2025 03:42,2025-01-23 03:42:00
+outage_logs,446,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00428', 'feeder_name': 'Textile Feeder', 'start_time': '2025-07-20 01:00', 'restoration_time': '2025-07-20 01:30', 'reported_cause': 'Planned maintenance'}",Retained CSV line 445
+outage_logs,448,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00430', '2025-07-04 12:50', '')",None
+outage_logs,449,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/07/2025 23:25,2025-07-27 23:25:00
+outage_logs,449,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,28/07/2025 00:35,2025-07-28 00:35:00
+outage_logs,455,Day-first timestamp,Parse start_time as DD/MM/YYYY,28/08/2025 23:20,2025-08-28 23:20:00
+outage_logs,455,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,29/08/2025 00:33,2025-08-29 00:33:00
+outage_logs,457,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00439', '2025-09-05 06:10', '')",None
+outage_logs,460,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/10/2025 21:55,2025-10-07 21:55:00
+outage_logs,460,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/10/2025 22:53,2025-10-07 22:53:00
+outage_logs,470,Day-first timestamp,Parse start_time as DD/MM/YYYY,02/02/2025 18:50,2025-02-02 18:50:00
+outage_logs,470,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/02/2025 20:31,2025-02-02 20:31:00
+outage_logs,473,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,476,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00457', 'feeder_name': 'Cement Feeder', 'start_time': '2025-04-13 09:40', 'restoration_time': '2025-04-13 10:14', 'reported_cause': 'Cable damage'}",Retained CSV line 475
+outage_logs,477,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,479,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/05/2025 21:45,2025-05-25 21:45:00
+outage_logs,479,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,26/05/2025 00:48,2025-05-26 00:48:00
+outage_logs,485,Feeder alias or formatting,Link to register ID,Cement,F13 Cement Feeder
+outage_logs,488,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,493,Day-first timestamp,Parse start_time as DD/MM/YYYY,02/10/2025 11:35,2025-10-02 11:35:00
+outage_logs,493,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/10/2025 11:46,2025-10-02 11:46:00
+outage_logs,495,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00476', '2025-11-25 04:00', '')",None
+outage_logs,506,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/04/2025 15:20,2025-04-05 15:20:00
+outage_logs,506,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/04/2025 16:08,2025-04-05 16:08:00
+outage_logs,511,Feeder alias or formatting,Link to register ID,Warehouse-Feeder,F14 Warehouse Feeder
+outage_logs,519,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,519,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00500', '2025-09-05 20:45', '')",None
+outage_logs,522,Feeder alias or formatting,Link to register ID,WAREHOUSE FEEDER,F14 Warehouse Feeder
+outage_logs,528,Feeder alias or formatting,Link to register ID,Warehouse Feeder  ,F14 Warehouse Feeder
+outage_logs,532,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,539,Feeder alias or formatting,Link to register ID,Dry Port,F15 Dry Port Feeder
+outage_logs,540,Day-first timestamp,Parse start_time as DD/MM/YYYY,01/03/2025 12:35,2025-03-01 12:35:00
+outage_logs,540,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,01/03/2025 13:02,2025-03-01 13:02:00
+outage_logs,542,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00522', 'feeder_name': 'Dry Port Feeder', 'start_time': '2025-03-16 21:35', 'restoration_time': '2025-03-16 22:39', 'reported_cause': 'Storm'}",Retained CSV line 541
+outage_logs,549,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/05/2025 03:25,2025-05-15 03:25:00
+outage_logs,549,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/05/2025 06:35,2025-05-15 06:35:00
+outage_logs,550,Day-first timestamp,Parse start_time as DD/MM/YYYY,04/05/2025 05:10,2025-05-04 05:10:00
+outage_logs,550,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,04/05/2025 09:06,2025-05-04 09:06:00
+outage_logs,554,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00534', '2025-05-24 11:15', '2025-05-24 09:00')",None
+outage_logs,557,Day-first timestamp,Parse start_time as DD/MM/YYYY,20/05/2025 14:05,2025-05-20 14:05:00
+outage_logs,557,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,20/05/2025 15:52,2025-05-20 15:52:00
+outage_logs,558,Feeder alias or formatting,Link to register ID,Dry Port,F15 Dry Port Feeder
+outage_logs,559,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00539', '2025-06-16 05:52', '2025-06-16 05:10')",None
+outage_logs,560,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00539', 'feeder_name': 'Dry Port Feeder', 'start_time': '2025-06-16 05:52', 'restoration_time': '2025-06-16 05:10', 'reported_cause': 'Transformer fault'}",Retained CSV line 559
+outage_logs,572,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/07/2025 02:15,2025-07-07 02:15:00
+outage_logs,572,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/07/2025 03:49,2025-07-07 03:49:00
+outage_logs,577,Day-first timestamp,Parse start_time as DD/MM/YYYY,19/07/2025 20:10,2025-07-19 20:10:00
+outage_logs,577,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,19/07/2025 23:48,2025-07-19 23:48:00
+outage_logs,581,Feeder alias or formatting,Link to register ID,Dry-Port-Feeder,F15 Dry Port Feeder
+outage_logs,585,Day-first timestamp,Parse start_time as DD/MM/YYYY,29/08/2025 07:00,2025-08-29 07:00:00
+outage_logs,585,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,29/08/2025 11:18,2025-08-29 11:18:00
+outage_logs,590,Feeder alias or formatting,Link to register ID,Dry Port,F15 Dry Port Feeder
+outage_logs,593,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00571', 'feeder_name': 'Dry Port Feeder', 'start_time': '2025-11-19 02:55', 'restoration_time': '2025-11-19 06:15', 'reported_cause': 'Overload'}",Retained CSV line 592
+outage_logs,597,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/12/2025 09:25,2025-12-27 09:25:00
+outage_logs,597,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,27/12/2025 10:43,2025-12-27 10:43:00
+outage_logs,603,Cause formatting,Standardize reported cause,STORM,Storm
+outage_logs,605,Feeder alias or formatting,Link to register ID,Steel-Yard-Feeder,F16 Steel Yard Feeder
+outage_logs,612,Day-first timestamp,Parse start_time as DD/MM/YYYY,13/05/2025 08:15,2025-05-13 08:15:00
+outage_logs,612,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,13/05/2025 10:21,2025-05-13 10:21:00
+outage_logs,616,Feeder alias or formatting,Link to register ID,Steel-Yard-Feeder,F16 Steel Yard Feeder
+outage_logs,624,Feeder alias or formatting,Link to register ID,Steel Yard Fdr,F16 Steel Yard Feeder
+outage_logs,626,Day-first timestamp,Parse start_time as DD/MM/YYYY,10/06/2025 02:10,2025-06-10 02:10:00
+outage_logs,626,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,10/06/2025 06:20,2025-06-10 06:20:00
+outage_logs,627,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00605', '2025-06-24 23:40', '2025-06-24 21:55')",None
+outage_logs,634,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/07/2025 13:50,2025-07-15 13:50:00
+outage_logs,634,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/07/2025 14:30,2025-07-15 14:30:00
+outage_logs,637,Day-first timestamp,Parse start_time as DD/MM/YYYY,20/08/2025 00:50,2025-08-20 00:50:00
+outage_logs,637,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,20/08/2025 03:36,2025-08-20 03:36:00
+outage_logs,642,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/09/2025 08:50,2025-09-22 08:50:00
+outage_logs,642,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/09/2025 10:01,2025-09-22 10:01:00
+outage_logs,643,Feeder alias or formatting,Link to register ID,Steel-Yard-Feeder,F16 Steel Yard Feeder
+outage_logs,648,Cause formatting,Standardize reported cause,Storm ,Storm
+outage_logs,652,Feeder alias or formatting,Link to register ID,Steel-Yard-Feeder,F16 Steel Yard Feeder
+outage_logs,658,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/01/2025 22:00,2025-01-15 22:00:00
+outage_logs,658,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/01/2025 23:49,2025-01-15 23:49:00
+outage_logs,665,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,670,Day-first timestamp,Parse start_time as DD/MM/YYYY,06/04/2025 21:15,2025-04-06 21:15:00
+outage_logs,670,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,06/04/2025 22:45,2025-04-06 22:45:00
+outage_logs,671,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00649', '2025-04-15 15:59', '2025-04-15 15:00')",None
+outage_logs,676,Day-first timestamp,Parse start_time as DD/MM/YYYY,17/06/2025 12:45,2025-06-17 12:45:00
+outage_logs,676,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,17/06/2025 13:49,2025-06-17 13:49:00
+outage_logs,683,Cause formatting,Standardize reported cause,STORM,Storm
+outage_logs,686,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,689,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/01/2025 12:00,2025-01-25 12:00:00
+outage_logs,689,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/01/2025 13:17,2025-01-25 13:17:00
+outage_logs,690,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,692,Day-first timestamp,Parse start_time as DD/MM/YYYY,08/01/2025 08:05,2025-01-08 08:05:00
+outage_logs,692,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,08/01/2025 08:29,2025-01-08 08:29:00
+outage_logs,694,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00671', 'feeder_name': 'Chemical Feeder', 'start_time': '2025-01-29 20:00', 'restoration_time': '2025-01-29 21:12', 'reported_cause': 'Transformer fault'}",Retained CSV line 693
+outage_logs,695,Day-first timestamp,Parse start_time as DD/MM/YYYY,19/02/2025 02:20,2025-02-19 02:20:00
+outage_logs,695,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,19/02/2025 04:13,2025-02-19 04:13:00
+outage_logs,696,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00673', '2025-02-01 06:42', '2025-02-01 06:05')",None
+outage_logs,702,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/04/2025 10:35,2025-04-27 10:35:00
+outage_logs,702,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,27/04/2025 11:37,2025-04-27 11:37:00
+outage_logs,710,Day-first timestamp,Parse start_time as DD/MM/YYYY,01/06/2025 01:20,2025-06-01 01:20:00
+outage_logs,710,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,01/06/2025 01:41,2025-06-01 01:41:00
+outage_logs,713,Day-first timestamp,Parse start_time as DD/MM/YYYY,02/08/2025 08:50,2025-08-02 08:50:00
+outage_logs,713,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/08/2025 09:31,2025-08-02 09:31:00
+outage_logs,714,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/10/2025 00:00,2025-10-24 00:00:00
+outage_logs,714,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/10/2025 02:28,2025-10-24 02:28:00
+outage_logs,721,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/11/2025 10:10,2025-11-27 10:10:00
+outage_logs,721,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,27/11/2025 11:05,2025-11-27 11:05:00
+outage_logs,722,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00698', 'feeder_name': 'Chemical Feeder', 'start_time': '27/11/2025 10:10', 'restoration_time': '27/11/2025 11:05', 'reported_cause': 'Planned maintenance'}",Retained CSV line 721
+outage_logs,725,Day-first timestamp,Parse start_time as DD/MM/YYYY,12/12/2025 22:20,2025-12-12 22:20:00
+outage_logs,725,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,12/12/2025 23:58,2025-12-12 23:58:00
+outage_logs,730,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00705', 'feeder_name': 'Assembly Feeder', 'start_time': '2025-01-02 18:00', 'restoration_time': '2025-01-02 19:14', 'reported_cause': 'Cable damage'}",Retained CSV line 729
+outage_logs,732,Feeder alias or formatting,Link to register ID,ASSEMBLY FEEDER,F19 Assembly Feeder
+outage_logs,737,Cause formatting,Standardize reported cause,Cable damage ,Cable damage
+outage_logs,745,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,752,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,753,Feeder alias or formatting,Link to register ID,Assembly Fdr,F19 Assembly Feeder
+outage_logs,754,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,756,Day-first timestamp,Parse start_time as DD/MM/YYYY,09/09/2025 13:20,2025-09-09 13:20:00
+outage_logs,756,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,09/09/2025 14:00,2025-09-09 14:00:00
+outage_logs,768,Cause formatting,Standardize reported cause,Storm ,Storm
+outage_logs,771,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,771,Day-first timestamp,Parse start_time as DD/MM/YYYY,19/02/2025 07:20,2025-02-19 07:20:00
+outage_logs,771,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,19/02/2025 08:18,2025-02-19 08:18:00
+outage_logs,780,Day-first timestamp,Parse start_time as DD/MM/YYYY,20/04/2025 17:55,2025-04-20 17:55:00
+outage_logs,780,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,20/04/2025 19:21,2025-04-20 19:21:00
+outage_logs,791,Cause formatting,Standardize reported cause,OVERLOAD,Overload
+outage_logs,794,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00768', 'feeder_name': 'Cold Store Feeder', 'start_time': '2025-07-01 07:40', 'restoration_time': '2025-07-01 08:37', 'reported_cause': 'Overload'}",Retained CSV line 793
+outage_logs,795,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/07/2025 01:55,2025-07-24 01:55:00
+outage_logs,795,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/07/2025 03:01,2025-07-24 03:01:00
+outage_logs,799,Day-first timestamp,Parse start_time as DD/MM/YYYY,17/08/2025 14:00,2025-08-17 14:00:00
+outage_logs,799,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,17/08/2025 14:17,2025-08-17 14:17:00
+outage_logs,801,Cause formatting,Standardize reported cause,overload,Overload
+outage_logs,802,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/09/2025 00:00,2025-09-23 00:00:00
+outage_logs,802,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/09/2025 00:47,2025-09-23 00:47:00
+outage_logs,804,Feeder alias or formatting,Link to register ID,Cold Store,F20 Cold Store Feeder
+outage_logs,809,Feeder alias or formatting,Link to register ID,Cold Store Feeder  ,F20 Cold Store Feeder
+outage_logs,812,Day-first timestamp,Parse start_time as DD/MM/YYYY,04/12/2025 04:25,2025-12-04 04:25:00
+outage_logs,812,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,04/12/2025 05:16,2025-12-04 05:16:00
+outage_logs,816,Cause formatting,Standardize reported cause,Storm ,Storm
+outage_logs,819,Day-first timestamp,Parse start_time as DD/MM/YYYY,11/04/2025 10:10,2025-04-11 10:10:00
+outage_logs,819,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,11/04/2025 14:23,2025-04-11 14:23:00
+outage_logs,820,Day-first timestamp,Parse start_time as DD/MM/YYYY,19/05/2025 09:40,2025-05-19 09:40:00
+outage_logs,820,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,19/05/2025 10:49,2025-05-19 10:49:00
+outage_logs,822,Feeder alias or formatting,Link to register ID,Hillview,F21 Hillview Feeder
+outage_logs,824,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00797', 'feeder_name': 'Hillview Feeder', 'start_time': '2025-06-07 23:35', 'restoration_time': '2025-06-08 00:02', 'reported_cause': 'Cable damage'}",Retained CSV line 823
+outage_logs,827,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/08/2025 03:00,2025-08-07 03:00:00
+outage_logs,827,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/08/2025 03:37,2025-08-07 03:37:00
+outage_logs,833,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/09/2025 22:35,2025-09-27 22:35:00
+outage_logs,833,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,28/09/2025 00:34,2025-09-28 00:34:00
+outage_logs,835,Feeder alias or formatting,Link to register ID,Hillview-Feeder,F21 Hillview Feeder
+outage_logs,837,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00809', 'feeder_name': 'Hillview Feeder', 'start_time': '2025-10-15 10:55', 'restoration_time': '2025-10-15 12:08', 'reported_cause': 'Planned maintenance'}",Retained CSV line 836
+outage_logs,844,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00815', 'feeder_name': 'Hillview Feeder', 'start_time': '2025-12-27 08:05', 'restoration_time': '2025-12-27 08:54', 'reported_cause': 'Planned maintenance'}",Retained CSV line 843
+outage_logs,847,Cause formatting,Standardize reported cause,STORM,Storm
+outage_logs,847,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/03/2025 00:55,2025-03-15 00:55:00
+outage_logs,847,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/03/2025 02:30,2025-03-15 02:30:00
+outage_logs,850,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,859,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00829', 'feeder_name': 'Lakeside Feeder', 'start_time': '2025-07-12 17:30', 'restoration_time': '2025-07-12 17:54', 'reported_cause': 'Cable damage'}",Retained CSV line 858
+outage_logs,860,Feeder alias or formatting,Link to register ID,Lakeside-Feeder,F22 Lakeside Feeder
+outage_logs,865,Feeder alias or formatting,Link to register ID,LAKESIDE FEEDER,F22 Lakeside Feeder
+outage_logs,866,Day-first timestamp,Parse start_time as DD/MM/YYYY,30/09/2025 06:15,2025-09-30 06:15:00
+outage_logs,866,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,30/09/2025 07:13,2025-09-30 07:13:00
+outage_logs,870,Feeder alias or formatting,Link to register ID,Lakeside,F22 Lakeside Feeder
+outage_logs,871,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/11/2025 14:45,2025-11-15 14:45:00
+outage_logs,871,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/11/2025 16:43,2025-11-15 16:43:00
+outage_logs,873,Cause formatting,Standardize reported cause,Storm ,Storm
+outage_logs,878,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00848', '2025-12-14 11:08', '2025-12-14 09:10')",None
+outage_logs,883,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00852', 'feeder_name': 'Lakeside Feeder', 'start_time': '2025-12-14 18:15', 'restoration_time': '2025-12-14 20:16', 'reported_cause': 'Overload'}",Retained CSV line 882
+outage_logs,884,Cause formatting,Standardize reported cause,storm,Storm
+outage_logs,886,Day-first timestamp,Parse start_time as DD/MM/YYYY,19/01/2025 16:25,2025-01-19 16:25:00
+outage_logs,886,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,19/01/2025 17:11,2025-01-19 17:11:00
+outage_logs,887,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00855', 'feeder_name': 'Greenfield Feeder', 'start_time': '19/01/2025 16:25', 'restoration_time': '19/01/2025 17:11', 'reported_cause': 'Storm'}",Retained CSV line 886
+outage_logs,889,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/02/2025 15:10,2025-02-27 15:10:00
+outage_logs,889,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,27/02/2025 16:11,2025-02-27 16:11:00
+outage_logs,894,Feeder alias or formatting,Link to register ID,Greenfield Fdr,F23 Greenfield Feeder
+outage_logs,899,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/07/2025 12:50,2025-07-25 12:50:00
+outage_logs,899,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/07/2025 14:40,2025-07-25 14:40:00
+outage_logs,900,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00868', '2025-07-03 13:07', '2025-07-03 12:40')",None
+outage_logs,906,Cause formatting,Standardize reported cause,Storm ,Storm
+outage_logs,907,Cause formatting,Standardize reported cause,PLANNED MAINTENANCE,Planned maintenance
+outage_logs,907,Day-first timestamp,Parse start_time as DD/MM/YYYY,30/08/2025 20:20,2025-08-30 20:20:00
+outage_logs,907,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,30/08/2025 21:02,2025-08-30 21:02:00
+outage_logs,909,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00876', 'feeder_name': 'Greenfield Feeder', 'start_time': '2025-08-09 17:20', 'restoration_time': '2025-08-09 18:55', 'reported_cause': 'Overload'}",Retained CSV line 908
+outage_logs,920,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/10/2025 09:40,2025-10-03 09:40:00
+outage_logs,920,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/10/2025 12:13,2025-10-03 12:13:00
+outage_logs,920,Feeder alias or formatting,Link to register ID,GREENFIELD FEEDER,F23 Greenfield Feeder
+outage_logs,924,Feeder alias or formatting,Link to register ID,greenfield feeder,F23 Greenfield Feeder
+outage_logs,925,Day-first timestamp,Parse start_time as DD/MM/YYYY,31/12/2025 17:30,2025-12-31 17:30:00
+outage_logs,925,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,31/12/2025 19:37,2025-12-31 19:37:00
+outage_logs,926,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/12/2025 16:50,2025-12-22 16:50:00
+outage_logs,926,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/12/2025 18:01,2025-12-22 18:01:00
+outage_logs,928,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,931,Feeder alias or formatting,Link to register ID,sunrise feeder,F24 Sunrise Feeder
+outage_logs,932,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/04/2025 08:55,2025-04-15 08:55:00
+outage_logs,932,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/04/2025 09:39,2025-04-15 09:39:00
+outage_logs,935,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00901', 'feeder_name': 'Sunrise Feeder', 'start_time': '2025-04-30 23:40', 'restoration_time': '2025-05-01 00:39', 'reported_cause': 'Line fault'}",Retained CSV line 934
+outage_logs,936,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00902', '2025-04-08 16:36', '2025-04-08 15:55')",None
+outage_logs,938,Day-first timestamp,Parse start_time as DD/MM/YYYY,20/05/2025 19:40,2025-05-20 19:40:00
+outage_logs,938,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,20/05/2025 21:20,2025-05-20 21:20:00
+outage_logs,941,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00906', 'feeder_name': 'Sunrise Feeder', 'start_time': '2025-05-22 15:40', 'restoration_time': '2025-05-22 17:10', 'reported_cause': 'Planned maintenance'}",Retained CSV line 940
+outage_logs,942,Cause formatting,Standardize reported cause,Planned maintenance ,Planned maintenance
+outage_logs,954,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/08/2025 02:10,2025-08-23 02:10:00
+outage_logs,954,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/08/2025 03:14,2025-08-23 03:14:00
+outage_logs,955,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,955,Feeder alias or formatting,Link to register ID,Sunrise-Feeder,F24 Sunrise Feeder
+outage_logs,965,Feeder alias or formatting,Link to register ID,Maple Feeder  ,F25 Maple Feeder
+outage_logs,967,Day-first timestamp,Parse start_time as DD/MM/YYYY,13/02/2025 13:20,2025-02-13 13:20:00
+outage_logs,967,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,13/02/2025 16:33,2025-02-13 16:33:00
+outage_logs,971,Day-first timestamp,Parse start_time as DD/MM/YYYY,30/03/2025 08:30,2025-03-30 08:30:00
+outage_logs,971,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,30/03/2025 18:42,2025-03-30 18:42:00
+outage_logs,977,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/05/2025 14:50,2025-05-07 14:50:00
+outage_logs,977,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/05/2025 15:33,2025-05-07 15:33:00
+outage_logs,986,Cause formatting,Standardize reported cause,PLANNED MAINTENANCE,Planned maintenance
+outage_logs,986,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00951', '2025-08-03 10:36', '2025-08-03 09:50')",None
+outage_logs,995,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,1003,Feeder alias or formatting,Link to register ID,Orchard-Feeder,F26 Orchard Feeder
+outage_logs,1006,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00970', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-05-11 18:05', 'restoration_time': '2025-05-11 18:49', 'reported_cause': 'Cable damage'}",Retained CSV line 1005
+outage_logs,1010,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00973', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-05-28 14:45', 'restoration_time': '2025-05-28 15:41', 'reported_cause': 'Storm'}",Retained CSV line 1009
+outage_logs,1015,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,1021,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00983', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-07-25 15:50', 'restoration_time': '2025-07-25 18:35', 'reported_cause': 'Overload'}",Retained CSV line 1020
+outage_logs,1023,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT00984', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-07-21 08:40', 'restoration_time': '2025-07-21 09:27', 'reported_cause': 'Line fault'}",Retained CSV line 1022
+outage_logs,1024,Feeder alias or formatting,Link to register ID,Orchard Fdr,F26 Orchard Feeder
+outage_logs,1025,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/07/2025 14:40,2025-07-15 14:40:00
+outage_logs,1025,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/07/2025 18:03,2025-07-15 18:03:00
+outage_logs,1034,Day-first timestamp,Parse start_time as DD/MM/YYYY,21/08/2025 21:35,2025-08-21 21:35:00
+outage_logs,1034,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/08/2025 09:07,2025-08-22 09:07:00
+outage_logs,1038,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT00999', '2025-09-19 05:00', '')",None
+outage_logs,1047,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01007', 'feeder_name': 'Riverside Feeder', 'start_time': '2025-01-24 14:05', 'restoration_time': '2025-01-24 15:24', 'reported_cause': 'Line fault'}",Retained CSV line 1046
+outage_logs,1049,Feeder alias or formatting,Link to register ID,Riverside,F27 Riverside Feeder
+outage_logs,1067,Cause formatting,Standardize reported cause,overload,Overload
+outage_logs,1067,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/06/2025 17:05,2025-06-03 17:05:00
+outage_logs,1067,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/06/2025 21:25,2025-06-03 21:25:00
+outage_logs,1070,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/06/2025 11:40,2025-06-03 11:40:00
+outage_logs,1070,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/06/2025 12:24,2025-06-03 12:24:00
+outage_logs,1073,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,1081,Feeder alias or formatting,Link to register ID,riverside feeder,F27 Riverside Feeder
+outage_logs,1083,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,1084,Cause formatting,Standardize reported cause,CABLE DAMAGE,Cable damage
+outage_logs,1087,Day-first timestamp,Parse start_time as DD/MM/YYYY,12/08/2025 07:15,2025-08-12 07:15:00
+outage_logs,1087,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,12/08/2025 09:23,2025-08-12 09:23:00
+outage_logs,1089,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/08/2025 05:30,2025-08-05 05:30:00
+outage_logs,1089,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/08/2025 06:00,2025-08-05 06:00:00
+outage_logs,1099,Feeder alias or formatting,Link to register ID,Valley-Feeder,F28 Valley Feeder
+outage_logs,1102,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01061', 'feeder_name': 'Valley Feeder', 'start_time': '2025-02-06 05:45', 'restoration_time': '2025-02-06 06:27', 'reported_cause': 'Transformer fault'}",Retained CSV line 1101
+outage_logs,1106,Feeder alias or formatting,Link to register ID,VALLEY FEEDER,F28 Valley Feeder
+outage_logs,1108,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01067', '2025-06-29 03:25', '2025-06-29 02:50')",None
+outage_logs,1113,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1114,Day-first timestamp,Parse start_time as DD/MM/YYYY,17/07/2025 03:30,2025-07-17 03:30:00
+outage_logs,1114,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,17/07/2025 04:26,2025-07-17 04:26:00
+outage_logs,1114,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1115,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1116,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1117,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1118,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1119,Feeder alias or formatting,Link to register ID,New Valley Feeder  ,F28 Valley Feeder
+outage_logs,1120,Day-first timestamp,Parse start_time as DD/MM/YYYY,10/09/2025 16:35,2025-09-10 16:35:00
+outage_logs,1120,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,10/09/2025 17:56,2025-09-10 17:56:00
+outage_logs,1120,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1121,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1122,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1123,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1124,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1125,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1126,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1127,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1128,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1129,Day-first timestamp,Parse start_time as DD/MM/YYYY,04/11/2025 02:45,2025-11-04 02:45:00
+outage_logs,1129,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,04/11/2025 03:56,2025-11-04 03:56:00
+outage_logs,1129,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1130,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,1130,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1131,Feeder alias or formatting,Link to register ID,New Valley Feeder,F28 Valley Feeder
+outage_logs,1134,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01093', '2025-01-08 20:40', '2025-01-08 18:35')",None
+outage_logs,1137,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/02/2025 12:25,2025-02-24 12:25:00
+outage_logs,1137,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/02/2025 13:14,2025-02-24 13:14:00
+outage_logs,1148,Feeder alias or formatting,Link to register ID,MEADOW FEEDER,F29 Meadow Feeder
+outage_logs,1149,Day-first timestamp,Parse start_time as DD/MM/YYYY,13/05/2025 18:45,2025-05-13 18:45:00
+outage_logs,1149,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,13/05/2025 19:55,2025-05-13 19:55:00
+outage_logs,1150,Day-first timestamp,Parse start_time as DD/MM/YYYY,16/05/2025 13:10,2025-05-16 13:10:00
+outage_logs,1150,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,16/05/2025 14:12,2025-05-16 14:12:00
+outage_logs,1155,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,1157,Cause formatting,Standardize reported cause,Overload ,Overload
+outage_logs,1157,Day-first timestamp,Parse start_time as DD/MM/YYYY,02/06/2025 03:15,2025-06-02 03:15:00
+outage_logs,1157,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/06/2025 05:27,2025-06-02 05:27:00
+outage_logs,1174,Cause formatting,Standardize reported cause,CABLE DAMAGE,Cable damage
+outage_logs,1176,Feeder alias or formatting,Link to register ID,Meadow Fdr,F29 Meadow Feeder
+outage_logs,1178,Cause formatting,Standardize reported cause,PLANNED MAINTENANCE,Planned maintenance
+outage_logs,1181,Feeder alias or formatting,Link to register ID,Meadow-Feeder,F29 Meadow Feeder
+outage_logs,1182,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/12/2025 21:50,2025-12-22 21:50:00
+outage_logs,1182,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/12/2025 22:24,2025-12-22 22:24:00
+outage_logs,1187,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01145', 'feeder_name': 'Pinewood Feeder', 'start_time': '2025-02-05 09:10', 'restoration_time': '2025-02-05 10:15', 'reported_cause': 'Storm'}",Retained CSV line 1186
+outage_logs,1188,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,1193,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01151', '2025-04-18 23:05', '')",None
+outage_logs,1204,Feeder alias or formatting,Link to register ID,PINEWOOD FEEDER,F30 Pinewood Feeder
+outage_logs,1209,Feeder alias or formatting,Link to register ID,Pinewood Fdr,F30 Pinewood Feeder
+outage_logs,1220,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01178', '2025-08-03 21:00', '')",None
+outage_logs,1226,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/09/2025 10:00,2025-09-23 10:00:00
+outage_logs,1226,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/09/2025 11:20,2025-09-23 11:20:00
+outage_logs,1226,Feeder alias or formatting,Link to register ID,Pinewood,F30 Pinewood Feeder
+outage_logs,1228,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/09/2025 17:45,2025-09-07 17:45:00
+outage_logs,1228,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/09/2025 18:33,2025-09-07 18:33:00
+outage_logs,1229,Cause formatting,Standardize reported cause,Overload ,Overload
+outage_logs,1229,Feeder alias or formatting,Link to register ID,Pinewood Feeder  ,F30 Pinewood Feeder
+outage_logs,1231,Day-first timestamp,Parse start_time as DD/MM/YYYY,30/10/2025 08:45,2025-10-30 08:45:00
+outage_logs,1231,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,30/10/2025 09:44,2025-10-30 09:44:00
+outage_logs,1232,Feeder alias or formatting,Link to register ID,Pinewood Fdr,F30 Pinewood Feeder
+outage_logs,1244,Feeder alias or formatting,Link to register ID,Canal Feeder  ,F31 Canal Feeder
+outage_logs,1247,Day-first timestamp,Parse start_time as DD/MM/YYYY,27/02/2025 21:05,2025-02-27 21:05:00
+outage_logs,1247,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,27/02/2025 23:32,2025-02-27 23:32:00
+outage_logs,1252,Day-first timestamp,Parse start_time as DD/MM/YYYY,01/03/2025 14:25,2025-03-01 14:25:00
+outage_logs,1252,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,01/03/2025 15:13,2025-03-01 15:13:00
+outage_logs,1266,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/07/2025 09:40,2025-07-23 09:40:00
+outage_logs,1266,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/07/2025 10:28,2025-07-23 10:28:00
+outage_logs,1266,Feeder alias or formatting,Link to register ID,CANAL FEEDER,F31 Canal Feeder
+outage_logs,1269,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01227', '2025-07-19 07:50', '')",None
+outage_logs,1273,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01230', 'feeder_name': 'Canal Feeder', 'start_time': '2025-07-10 17:25', 'restoration_time': '2025-07-10 20:02', 'reported_cause': 'Overload'}",Retained CSV line 1272
+outage_logs,1276,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01232', 'feeder_name': 'Canal Feeder', 'start_time': '2025-07-06 19:55', 'restoration_time': '2025-07-06 20:59', 'reported_cause': 'Overload'}",Retained CSV line 1275
+outage_logs,1288,Day-first timestamp,Parse start_time as DD/MM/YYYY,10/09/2025 03:40,2025-09-10 03:40:00
+outage_logs,1288,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,10/09/2025 05:33,2025-09-10 05:33:00
+outage_logs,1291,Cause formatting,Standardize reported cause,overload,Overload
+outage_logs,1293,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/09/2025 00:45,2025-09-07 00:45:00
+outage_logs,1293,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/09/2025 01:26,2025-09-07 01:26:00
+outage_logs,1295,Day-first timestamp,Parse start_time as DD/MM/YYYY,01/10/2025 22:40,2025-10-01 22:40:00
+outage_logs,1295,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/10/2025 01:24,2025-10-02 01:24:00
+outage_logs,1298,Day-first timestamp,Parse start_time as DD/MM/YYYY,16/10/2025 16:10,2025-10-16 16:10:00
+outage_logs,1298,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,16/10/2025 16:54,2025-10-16 16:54:00
+outage_logs,1300,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01255', 'feeder_name': 'Canal Feeder', 'start_time': '2025-10-08 04:45', 'restoration_time': '2025-10-08 07:32', 'reported_cause': 'Transformer fault'}",Retained CSV line 1299
+outage_logs,1301,Day-first timestamp,Parse start_time as DD/MM/YYYY,29/11/2025 03:50,2025-11-29 03:50:00
+outage_logs,1301,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,29/11/2025 04:52,2025-11-29 04:52:00
+outage_logs,1302,Feeder alias or formatting,Link to register ID,CANAL FEEDER,F31 Canal Feeder
+outage_logs,1305,Day-first timestamp,Parse start_time as DD/MM/YYYY,11/12/2025 05:15,2025-12-11 05:15:00
+outage_logs,1305,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,11/12/2025 07:24,2025-12-11 07:24:00
+outage_logs,1306,Feeder alias or formatting,Link to register ID,Canal Fdr,F31 Canal Feeder
+outage_logs,1307,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/01/2025 08:30,2025-01-03 08:30:00
+outage_logs,1307,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/01/2025 09:41,2025-01-03 09:41:00
+outage_logs,1309,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01264', '2025-01-15 05:15', '2025-01-15 04:20')",None
+outage_logs,1311,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01266', '2025-02-28 02:10', '')",None
+outage_logs,1313,Day-first timestamp,Parse start_time as DD/MM/YYYY,02/02/2025 06:15,2025-02-02 06:15:00
+outage_logs,1313,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/02/2025 07:54,2025-02-02 07:54:00
+outage_logs,1315,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/03/2025 10:55,2025-03-22 10:55:00
+outage_logs,1315,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/03/2025 11:25,2025-03-22 11:25:00
+outage_logs,1317,Feeder alias or formatting,Link to register ID,Windmill Feeder  ,F32 Windmill Feeder
+outage_logs,1320,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01274', 'feeder_name': 'Windmill Feeder', 'start_time': '2025-03-12 16:15', 'restoration_time': '2025-03-12 19:19', 'reported_cause': 'Transformer fault'}",Retained CSV line 1319
+outage_logs,1321,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01275', '2025-03-31 22:03', '2025-03-31 20:45')",None
+outage_logs,1332,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01286', '2025-06-20 16:10', '')",None
+outage_logs,1338,Cause formatting,Standardize reported cause,Overload ,Overload
+outage_logs,1348,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01302', '2025-08-02 04:45', '')",None
+outage_logs,1349,Day-first timestamp,Parse start_time as DD/MM/YYYY,04/08/2025 16:50,2025-08-04 16:50:00
+outage_logs,1349,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,04/08/2025 18:46,2025-08-04 18:46:00
+outage_logs,1350,Feeder alias or formatting,Link to register ID,Windmill-Feeder,F32 Windmill Feeder
+outage_logs,1351,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01305', '2025-08-05 14:59', '2025-08-05 14:15')",None
+outage_logs,1354,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/10/2025 23:10,2025-10-25 23:10:00
+outage_logs,1354,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/10/2025 23:40,2025-10-25 23:40:00
+outage_logs,1359,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01312', 'feeder_name': 'Windmill Feeder', 'start_time': '2025-12-25 15:30', 'restoration_time': '2025-12-25 16:32', 'reported_cause': 'Cable damage'}",Retained CSV line 1358
+outage_logs,1360,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01313', '2025-12-23 07:31', '2025-12-23 04:10')",None
+outage_logs,1362,Day-first timestamp,Parse start_time as DD/MM/YYYY,04/01/2025 01:05,2025-01-04 01:05:00
+outage_logs,1362,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,04/01/2025 01:24,2025-01-04 01:24:00
+outage_logs,1367,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01320', '2025-01-26 15:45', '')",None
+outage_logs,1370,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/03/2025 02:15,2025-03-07 02:15:00
+outage_logs,1370,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/03/2025 02:57,2025-03-07 02:57:00
+outage_logs,1371,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01323', 'feeder_name': 'Harvest Feeder', 'start_time': '07/03/2025 02:15', 'restoration_time': '07/03/2025 02:57', 'reported_cause': 'Line fault'}",Retained CSV line 1370
+outage_logs,1374,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01326', '2025-04-18 23:28', '2025-04-18 21:15')",None
+outage_logs,1377,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01328', 'feeder_name': 'Harvest Feeder', 'start_time': '2025-04-01 21:30', 'restoration_time': '2025-04-01 22:58', 'reported_cause': 'Planned maintenance'}",Retained CSV line 1376
+outage_logs,1378,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/04/2025 05:00,2025-04-22 05:00:00
+outage_logs,1378,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/04/2025 05:43,2025-04-22 05:43:00
+outage_logs,1383,Day-first timestamp,Parse start_time as DD/MM/YYYY,06/05/2025 18:45,2025-05-06 18:45:00
+outage_logs,1383,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,06/05/2025 19:52,2025-05-06 19:52:00
+outage_logs,1386,Day-first timestamp,Parse start_time as DD/MM/YYYY,09/06/2025 06:10,2025-06-09 06:10:00
+outage_logs,1386,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,09/06/2025 07:18,2025-06-09 07:18:00
+outage_logs,1389,Day-first timestamp,Parse start_time as DD/MM/YYYY,10/06/2025 08:05,2025-06-10 08:05:00
+outage_logs,1389,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,10/06/2025 11:00,2025-06-10 11:00:00
+outage_logs,1390,Day-first timestamp,Parse start_time as DD/MM/YYYY,11/07/2025 04:00,2025-07-11 04:00:00
+outage_logs,1390,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,11/07/2025 06:35,2025-07-11 06:35:00
+outage_logs,1395,Day-first timestamp,Parse start_time as DD/MM/YYYY,28/08/2025 20:50,2025-08-28 20:50:00
+outage_logs,1395,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,28/08/2025 21:42,2025-08-28 21:42:00
+outage_logs,1407,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01357', 'feeder_name': 'Harvest Feeder', 'start_time': '2025-11-27 21:20', 'restoration_time': '2025-11-27 22:17', 'reported_cause': 'Cable damage'}",Retained CSV line 1406
+outage_logs,1421,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01371', '2025-04-24 01:50', '')",None
+outage_logs,1422,Cause formatting,Standardize reported cause,Planned maintenance ,Planned maintenance
+outage_logs,1424,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,1430,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/05/2025 06:45,2025-05-24 06:45:00
+outage_logs,1430,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,24/05/2025 08:08,2025-05-24 08:08:00
+outage_logs,1434,Day-first timestamp,Parse start_time as DD/MM/YYYY,20/05/2025 01:25,2025-05-20 01:25:00
+outage_logs,1434,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,20/05/2025 03:29,2025-05-20 03:29:00
+outage_logs,1438,Feeder alias or formatting,Link to register ID,Tubewell Feeder  ,F34 Tubewell Feeder
+outage_logs,1441,Feeder alias or formatting,Link to register ID,Tubewell Fdr,F34 Tubewell Feeder
+outage_logs,1446,Day-first timestamp,Parse start_time as DD/MM/YYYY,04/06/2025 18:05,2025-06-04 18:05:00
+outage_logs,1446,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,04/06/2025 21:02,2025-06-04 21:02:00
+outage_logs,1447,Feeder alias or formatting,Link to register ID,Tubewell Feeder  ,F34 Tubewell Feeder
+outage_logs,1452,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,1459,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01408', 'feeder_name': 'Tubewell Feeder', 'start_time': '2025-07-25 11:25', 'restoration_time': '2025-07-25 14:16', 'reported_cause': 'Overload'}",Retained CSV line 1458
+outage_logs,1461,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/08/2025 21:45,2025-08-23 21:45:00
+outage_logs,1461,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/08/2025 22:47,2025-08-23 22:47:00
+outage_logs,1462,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,1465,Day-first timestamp,Parse start_time as DD/MM/YYYY,18/08/2025 15:55,2025-08-18 15:55:00
+outage_logs,1465,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,18/08/2025 19:47,2025-08-18 19:47:00
+outage_logs,1467,Day-first timestamp,Parse start_time as DD/MM/YYYY,06/08/2025 00:05,2025-08-06 00:05:00
+outage_logs,1467,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,06/08/2025 00:45,2025-08-06 00:45:00
+outage_logs,1468,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/08/2025 03:25,2025-08-22 03:25:00
+outage_logs,1468,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/08/2025 04:53,2025-08-22 04:53:00
+outage_logs,1470,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/09/2025 09:05,2025-09-07 09:05:00
+outage_logs,1470,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/09/2025 12:49,2025-09-07 12:49:00
+outage_logs,1471,Day-first timestamp,Parse start_time as DD/MM/YYYY,17/09/2025 17:10,2025-09-17 17:10:00
+outage_logs,1471,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,17/09/2025 18:04,2025-09-17 18:04:00
+outage_logs,1474,Day-first timestamp,Parse start_time as DD/MM/YYYY,18/11/2025 20:40,2025-11-18 20:40:00
+outage_logs,1474,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,18/11/2025 21:30,2025-11-18 21:30:00
+outage_logs,1477,Cause formatting,Standardize reported cause,storm,Storm
+outage_logs,1477,Feeder alias or formatting,Link to register ID,tubewell feeder,F34 Tubewell Feeder
+outage_logs,1482,Feeder alias or formatting,Link to register ID,brick kiln feeder,F35 Brick Kiln Feeder
+outage_logs,1488,Day-first timestamp,Parse start_time as DD/MM/YYYY,22/02/2025 09:40,2025-02-22 09:40:00
+outage_logs,1488,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,22/02/2025 10:24,2025-02-22 10:24:00
+outage_logs,1490,Cause formatting,Standardize reported cause,CABLE DAMAGE,Cable damage
+outage_logs,1495,Cause formatting,Standardize reported cause,Cable damage ,Cable damage
+outage_logs,1497,Feeder alias or formatting,Link to register ID,Brick Kiln Feeder  ,F35 Brick Kiln Feeder
+outage_logs,1498,Cause formatting,Standardize reported cause,Overload ,Overload
+outage_logs,1501,Cause formatting,Standardize reported cause,Cable damage ,Cable damage
+outage_logs,1504,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/05/2025 00:00,2025-05-03 00:00:00
+outage_logs,1504,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/05/2025 00:36,2025-05-03 00:36:00
+outage_logs,1506,Feeder alias or formatting,Link to register ID,Brick-Kiln-Feeder,F35 Brick Kiln Feeder
+outage_logs,1511,Feeder alias or formatting,Link to register ID,Brick Kiln,F35 Brick Kiln Feeder
+outage_logs,1513,Cause formatting,Standardize reported cause,Overload ,Overload
+outage_logs,1515,Cause formatting,Standardize reported cause,transformer fault,Transformer fault
+outage_logs,1524,Day-first timestamp,Parse start_time as DD/MM/YYYY,29/07/2025 11:10,2025-07-29 11:10:00
+outage_logs,1524,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,29/07/2025 12:03,2025-07-29 12:03:00
+outage_logs,1526,Cause formatting,Standardize reported cause,Overload ,Overload
+outage_logs,1527,Cause formatting,Standardize reported cause,OVERLOAD,Overload
+outage_logs,1527,Day-first timestamp,Parse start_time as DD/MM/YYYY,01/07/2025 08:10,2025-07-01 08:10:00
+outage_logs,1527,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,01/07/2025 09:18,2025-07-01 09:18:00
+outage_logs,1528,Feeder alias or formatting,Link to register ID,Brick Kiln Fdr,F35 Brick Kiln Feeder
+outage_logs,1535,Feeder alias or formatting,Link to register ID,Brick Kiln Fdr,F35 Brick Kiln Feeder
+outage_logs,1550,Day-first timestamp,Parse start_time as DD/MM/YYYY,18/09/2025 20:45,2025-09-18 20:45:00
+outage_logs,1550,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,18/09/2025 21:45,2025-09-18 21:45:00
+outage_logs,1551,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,1552,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,1556,Day-first timestamp,Parse start_time as DD/MM/YYYY,26/10/2025 01:25,2025-10-26 01:25:00
+outage_logs,1556,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,26/10/2025 03:18,2025-10-26 03:18:00
+outage_logs,1563,Day-first timestamp,Parse start_time as DD/MM/YYYY,07/11/2025 08:30,2025-11-07 08:30:00
+outage_logs,1563,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,07/11/2025 09:06,2025-11-07 09:06:00
+outage_logs,1565,Feeder alias or formatting,Link to register ID,Brick Kiln,F35 Brick Kiln Feeder
+outage_logs,1566,Day-first timestamp,Parse start_time as DD/MM/YYYY,21/12/2025 19:40,2025-12-21 19:40:00
+outage_logs,1566,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,21/12/2025 21:47,2025-12-21 21:47:00
+outage_logs,1568,Day-first timestamp,Parse start_time as DD/MM/YYYY,26/12/2025 08:35,2025-12-26 08:35:00
+outage_logs,1568,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,26/12/2025 09:04,2025-12-26 09:04:00
+outage_logs,1570,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01518', 'feeder_name': 'Brick Kiln Feeder', 'start_time': '2025-12-28 10:40', 'restoration_time': '2025-12-28 11:21', 'reported_cause': 'Transformer fault'}",Retained CSV line 1569
+outage_logs,1572,Feeder alias or formatting,Link to register ID,BRICK KILN FEEDER,F35 Brick Kiln Feeder
+outage_logs,1573,Day-first timestamp,Parse start_time as DD/MM/YYYY,02/12/2025 05:00,2025-12-02 05:00:00
+outage_logs,1573,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,02/12/2025 08:11,2025-12-02 08:11:00
+outage_logs,1582,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01530', '2025-02-28 16:21', '2025-02-28 12:45')",None
+outage_logs,1583,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/03/2025 00:25,2025-03-05 00:25:00
+outage_logs,1583,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/03/2025 01:21,2025-03-05 01:21:00
+outage_logs,1585,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/03/2025 09:15,2025-03-15 09:15:00
+outage_logs,1585,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/03/2025 10:03,2025-03-15 10:03:00
+outage_logs,1587,Cause formatting,Standardize reported cause,transformer fault,Transformer fault
+outage_logs,1593,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01541', '2025-05-28 07:47', '2025-05-28 07:10')",None
+outage_logs,1605,Day-first timestamp,Parse start_time as DD/MM/YYYY,30/07/2025 10:25,2025-07-30 10:25:00
+outage_logs,1605,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,30/07/2025 11:40,2025-07-30 11:40:00
+outage_logs,1610,Day-first timestamp,Parse start_time as DD/MM/YYYY,19/07/2025 08:55,2025-07-19 08:55:00
+outage_logs,1610,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,19/07/2025 13:52,2025-07-19 13:52:00
+outage_logs,1619,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/08/2025 15:15,2025-08-03 15:15:00
+outage_logs,1619,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/08/2025 18:45,2025-08-03 18:45:00
+outage_logs,1625,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01573', '2025-09-09 23:40', '2025-09-09 20:10')",None
+outage_logs,1632,Cause formatting,Standardize reported cause,TRANSFORMER FAULT,Transformer fault
+outage_logs,1633,Day-first timestamp,Parse start_time as DD/MM/YYYY,18/12/2025 19:20,2025-12-18 19:20:00
+outage_logs,1633,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,18/12/2025 21:11,2025-12-18 21:11:00
+outage_logs,1649,Day-first timestamp,Parse start_time as DD/MM/YYYY,28/06/2025 16:10,2025-06-28 16:10:00
+outage_logs,1649,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,28/06/2025 17:26,2025-06-28 17:26:00
+outage_logs,1650,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,1652,Cause formatting,Standardize reported cause,STORM,Storm
+outage_logs,1657,Feeder alias or formatting,Link to register ID,pasture feeder,F37 Pasture Feeder
+outage_logs,1659,Cause formatting,Standardize reported cause,cable damage,Cable damage
+outage_logs,1659,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/09/2025 03:25,2025-09-23 03:25:00
+outage_logs,1659,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/09/2025 03:47,2025-09-23 03:47:00
+outage_logs,1659,Feeder alias or formatting,Link to register ID,Pasture-Feeder,F37 Pasture Feeder
+outage_logs,1667,Cause formatting,Standardize reported cause,Cable damage ,Cable damage
+outage_logs,1671,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/11/2025 15:25,2025-11-23 15:25:00
+outage_logs,1671,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/11/2025 16:23,2025-11-23 16:23:00
+outage_logs,1674,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/11/2025 09:20,2025-11-03 09:20:00
+outage_logs,1674,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/11/2025 09:39,2025-11-03 09:39:00
+outage_logs,1675,Feeder alias or formatting,Link to register ID,Pasture Fdr,F37 Pasture Feeder
+outage_logs,1679,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,1690,Feeder alias or formatting,Link to register ID,barrage feeder,F38 Barrage Feeder
+outage_logs,1692,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01639', 'feeder_name': 'Barrage Feeder', 'start_time': '2025-02-25 20:50', 'restoration_time': '2025-02-25 21:33', 'reported_cause': 'Planned maintenance'}",Retained CSV line 1691
+outage_logs,1697,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01644', '2025-03-17 17:55', '2025-03-17 16:45')",None
+outage_logs,1702,Day-first timestamp,Parse start_time as DD/MM/YYYY,05/05/2025 10:20,2025-05-05 10:20:00
+outage_logs,1702,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,05/05/2025 11:02,2025-05-05 11:02:00
+outage_logs,1705,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01652', '2025-06-10 11:38', '2025-06-10 11:00')",None
+outage_logs,1716,Feeder alias or formatting,Link to register ID,Barrage,F38 Barrage Feeder
+outage_logs,1719,Feeder alias or formatting,Link to register ID,Barrage-Feeder,F38 Barrage Feeder
+outage_logs,1720,Feeder alias or formatting,Link to register ID,Barrage Feeder  ,F38 Barrage Feeder
+outage_logs,1723,Day-first timestamp,Parse start_time as DD/MM/YYYY,03/12/2025 16:35,2025-12-03 16:35:00
+outage_logs,1723,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,03/12/2025 18:08,2025-12-03 18:08:00
+outage_logs,1729,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,1729,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/01/2025 16:40,2025-01-23 16:40:00
+outage_logs,1729,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/01/2025 18:30,2025-01-23 18:30:00
+outage_logs,1733,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,1745,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01691', 'feeder_name': 'Stonebridge Feeder', 'start_time': '2025-04-19 14:30', 'restoration_time': '2025-04-19 16:06', 'reported_cause': 'Transformer fault'}",Retained CSV line 1744
+outage_logs,1747,Feeder alias or formatting,Link to register ID,Stonebridge Feeder  ,F39 Stonebridge Feeder
+outage_logs,1748,Cause formatting,Standardize reported cause,PLANNED MAINTENANCE,Planned maintenance
+outage_logs,1749,Day-first timestamp,Parse start_time as DD/MM/YYYY,15/05/2025 07:00,2025-05-15 07:00:00
+outage_logs,1749,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,15/05/2025 07:32,2025-05-15 07:32:00
+outage_logs,1752,Day-first timestamp,Parse start_time as DD/MM/YYYY,06/05/2025 04:40,2025-05-06 04:40:00
+outage_logs,1752,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,06/05/2025 04:51,2025-05-06 04:51:00
+outage_logs,1759,Day-first timestamp,Parse start_time as DD/MM/YYYY,10/06/2025 17:25,2025-06-10 17:25:00
+outage_logs,1759,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,10/06/2025 18:06,2025-06-10 18:06:00
+outage_logs,1760,Feeder alias or formatting,Link to register ID,Stonebridge Fdr,F39 Stonebridge Feeder
+outage_logs,1768,Cause formatting,Standardize reported cause,LINE FAULT,Line fault
+outage_logs,1769,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01714', 'feeder_name': 'Stonebridge Feeder', 'start_time': '2025-06-01 20:15', 'restoration_time': '2025-06-01 22:58', 'reported_cause': 'LINE FAULT'}",Retained CSV line 1768
+outage_logs,1774,Cause formatting,Standardize reported cause,Planned maintenance ,Planned maintenance
+outage_logs,1778,Cause formatting,Standardize reported cause,planned maintenance,Planned maintenance
+outage_logs,1779,Cause formatting,Standardize reported cause,overload,Overload
+outage_logs,1779,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01724', '2025-07-04 10:10', '')",None
+outage_logs,1780,Feeder alias or formatting,Link to register ID,stonebridge feeder,F39 Stonebridge Feeder
+outage_logs,1783,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01727', 'feeder_name': 'Stonebridge Feeder', 'start_time': '2025-07-28 19:55', 'restoration_time': '2025-07-28 21:48', 'reported_cause': 'Line fault'}",Retained CSV line 1782
+outage_logs,1785,Day-first timestamp,Parse start_time as DD/MM/YYYY,18/07/2025 13:40,2025-07-18 13:40:00
+outage_logs,1785,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,18/07/2025 16:44,2025-07-18 16:44:00
+outage_logs,1790,Feeder alias or formatting,Link to register ID,STONEBRIDGE FEEDER,F39 Stonebridge Feeder
+outage_logs,1791,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01734', 'feeder_name': 'STONEBRIDGE FEEDER', 'start_time': '2025-08-31 16:10', 'restoration_time': '2025-08-31 17:11', 'reported_cause': 'Overload'}",Retained CSV line 1790
+outage_logs,1794,Cause formatting,Standardize reported cause,overload,Overload
+outage_logs,1796,Day-first timestamp,Parse start_time as DD/MM/YYYY,24/09/2025 22:20,2025-09-24 22:20:00
+outage_logs,1796,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/09/2025 01:02,2025-09-25 01:02:00
+outage_logs,1803,Feeder alias or formatting,Link to register ID,Stonebridge,F39 Stonebridge Feeder
+outage_logs,1806,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/12/2025 18:10,2025-12-25 18:10:00
+outage_logs,1806,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/12/2025 20:26,2025-12-25 20:26:00
+outage_logs,1807,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01749', 'feeder_name': 'Stonebridge Feeder', 'start_time': '25/12/2025 18:10', 'restoration_time': '25/12/2025 20:26', 'reported_cause': 'Planned maintenance'}",Retained CSV line 1806
+outage_logs,1809,Cause formatting,Standardize reported cause,Line fault ,Line fault
+outage_logs,1811,Day-first timestamp,Parse start_time as DD/MM/YYYY,19/01/2025 15:35,2025-01-19 15:35:00
+outage_logs,1811,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,19/01/2025 16:20,2025-01-19 16:20:00
+outage_logs,1812,Day-first timestamp,Parse start_time as DD/MM/YYYY,23/01/2025 09:50,2025-01-23 09:50:00
+outage_logs,1812,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,23/01/2025 11:14,2025-01-23 11:14:00
+outage_logs,1814,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01756', '2025-01-02 23:00', '2025-01-02 21:05')",None
+outage_logs,1830,Cause formatting,Standardize reported cause,OVERLOAD,Overload
+outage_logs,1831,Cause formatting,Standardize reported cause,Overload ,Overload
+outage_logs,1834,Cause formatting,Standardize reported cause,storm,Storm
+outage_logs,1837,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01778', 'feeder_name': 'Mango Grove Feeder', 'start_time': '2025-06-25 02:35', 'restoration_time': '2025-06-25 04:03', 'reported_cause': 'Overload'}",Retained CSV line 1836
+outage_logs,1849,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01790', '2025-08-05 18:35', '')",None
+outage_logs,1855,Long positive outage,Retain duration warning,OUT01796,14.0
+outage_logs,1857,Day-first timestamp,Parse start_time as DD/MM/YYYY,16/08/2025 09:35,2025-08-16 09:35:00
+outage_logs,1857,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,16/08/2025 10:31,2025-08-16 10:31:00
+outage_logs,1858,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01798', 'feeder_name': 'Mango Grove Feeder', 'start_time': '16/08/2025 09:35', 'restoration_time': '16/08/2025 10:31', 'reported_cause': 'Overload'}",Retained CSV line 1857
+outage_logs,1859,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01799', '2025-09-30 00:07', '2025-09-29 21:10')",None
+outage_logs,1860,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01800', '2025-09-12 19:25', '')",None
+outage_logs,1862,Day-first timestamp,Parse start_time as DD/MM/YYYY,25/09/2025 12:50,2025-09-25 12:50:00
+outage_logs,1862,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,25/09/2025 13:44,2025-09-25 13:44:00
+outage_logs,1863,Day-first timestamp,Parse start_time as DD/MM/YYYY,13/09/2025 19:55,2025-09-13 19:55:00
+outage_logs,1863,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,13/09/2025 21:12,2025-09-13 21:12:00
+outage_logs,1872,Feeder alias or formatting,Link to register ID,MANGO GROVE FEEDER,F40 Mango Grove Feeder
+outage_logs,1873,Missing or nonpositive outage duration,"Count event, exclude duration","('OUT01813', '2025-11-08 10:50', '')",None
+outage_logs,1874,Exact duplicate,Discard duplicate,"{'outage_id': 'OUT01813', 'feeder_name': 'Mango Grove Feeder', 'start_time': '2025-11-08 10:50', 'restoration_time': '', 'reported_cause': 'Line fault'}",Retained CSV line 1873
+outage_logs,1875,Cause formatting,Standardize reported cause,line fault,Line fault
+outage_logs,1878,Cause formatting,Standardize reported cause,Transformer fault ,Transformer fault
+outage_logs,1881,Feeder alias or formatting,Link to register ID,Mango Grove Fdr,F40 Mango Grove Feeder

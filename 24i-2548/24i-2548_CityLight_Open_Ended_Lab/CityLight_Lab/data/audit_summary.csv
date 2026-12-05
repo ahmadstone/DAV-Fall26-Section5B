@@ -1,0 +1,27 @@
+source,rule,action,affected_rows
+billing_records,Exact duplicate,Discard duplicate,25
+billing_records,Feeder alias or formatting,Link to register ID,106
+billing_records,Missing or invalid payment pair,Exclude pair from collection and recovery,18
+billing_records,Tariff name,Standardize tariff,20
+energy_records,Energy unit,Convert to kWh,35
+energy_records,Exact duplicate,Discard duplicate,12
+energy_records,Feeder alias or formatting,Link to register ID,44
+energy_records,Field note confirms partial supply,Exclude pair from loss measures,1
+energy_records,Identical readings across different months,Retain and flag for field verification,9
+energy_records,Impossible energy pair,Exclude pair from loss measures,7
+energy_records,Incomplete energy pair,Exclude pair from loss measures,6
+energy_records,Load unit,Convert to kW,18
+energy_records,Loss of at least 30%,Retain loss warning,42
+energy_records,Memo meter bias,Divide supplied kWh by 1.14,40
+energy_records,Missing or invalid peak,Leave loading unknown,4
+energy_records,Peak exceeds estimated capacity,Retain loading warning,15
+energy_records,Plant closed for maintenance,Retain documented low demand,1
+feeder_register,Capacity unit,Convert to kVA,6
+field_notes,Documented rename,Register alias,2
+outage_logs,Cause formatting,Standardize reported cause,101
+outage_logs,Day-first timestamp,Parse restoration_time as DD/MM/YYYY,182
+outage_logs,Day-first timestamp,Parse start_time as DD/MM/YYYY,182
+outage_logs,Exact duplicate,Discard duplicate,60
+outage_logs,Feeder alias or formatting,Link to register ID,143
+outage_logs,Long positive outage,Retain duration warning,2
+outage_logs,Missing or nonpositive outage duration,"Count event, exclude duration",45
