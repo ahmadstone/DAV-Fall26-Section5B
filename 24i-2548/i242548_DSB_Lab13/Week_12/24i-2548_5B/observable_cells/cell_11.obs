@@ -1,0 +1,107 @@
+const task3_daily_trend = ({
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 680,
+  "height": 320,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    }
+  },
+  "title": "Daily PM2.5 and lab alert limit",
+  "transform": [
+    {
+      "filter": "isValid(datum.pm25)"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "point": true
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": "Date"
+        },
+        "y": {
+          "field": "pm25",
+          "type": "quantitative",
+          "title": "PM2.5",
+          "scale": {
+            "zero": true
+          }
+        },
+        "color": {
+          "field": "station",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Industrial Zone",
+              "City Center",
+              "Green Park"
+            ],
+            "range": [
+              "#b44a32",
+              "#27748b",
+              "#508051"
+            ]
+          },
+          "title": "Station"
+        },
+        "tooltip": [
+          {
+            "field": "date",
+            "type": "temporal",
+            "title": "Date",
+            "format": "%Y-%m-%d"
+          },
+          {
+            "field": "station",
+            "type": "nominal"
+          },
+          {
+            "field": "pm25",
+            "type": "quantitative",
+            "title": "PM2.5",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "limit": 75
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#9c3434",
+        "strokeDash": [
+          6,
+          4
+        ]
+      },
+      "encoding": {
+        "y": {
+          "field": "limit",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "limit",
+            "title": "Lab alert limit"
+          }
+        ]
+      }
+    }
+  ]
+});

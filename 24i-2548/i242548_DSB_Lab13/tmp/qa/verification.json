@@ -1,0 +1,82 @@
+{
+  "initial": {
+    "station": "Industrial Zone",
+    "limit": 75,
+    "above": 74,
+    "valid": 86,
+    "missing": 6
+  },
+  "cases": [
+    {
+      "station": "Industrial Zone",
+      "limit": 30,
+      "above": 86,
+      "valid": 86,
+      "missing": 6
+    },
+    {
+      "station": "Industrial Zone",
+      "limit": 75,
+      "above": 74,
+      "valid": 86,
+      "missing": 6
+    },
+    {
+      "station": "Industrial Zone",
+      "limit": 150,
+      "above": 0,
+      "valid": 86,
+      "missing": 6
+    },
+    {
+      "station": "City Center",
+      "limit": 30,
+      "above": 90,
+      "valid": 90,
+      "missing": 2
+    },
+    {
+      "station": "City Center",
+      "limit": 75,
+      "above": 51,
+      "valid": 90,
+      "missing": 2
+    },
+    {
+      "station": "City Center",
+      "limit": 150,
+      "above": 0,
+      "valid": 90,
+      "missing": 2
+    },
+    {
+      "station": "Green Park",
+      "limit": 30,
+      "above": 69,
+      "valid": 88,
+      "missing": 4
+    },
+    {
+      "station": "Green Park",
+      "limit": 75,
+      "above": 8,
+      "valid": 88,
+      "missing": 4
+    },
+    {
+      "station": "Green Park",
+      "limit": 150,
+      "above": 0,
+      "valid": 88,
+      "missing": 4
+    }
+  ],
+  "specs": {
+    "task1_data_audit": true,
+    "task2_station_means": true,
+    "task3_daily_trend": true,
+    "task4_monthly_means": true,
+    "task5_wind_relationship": true
+  },
+  "pageErrors": []
+}

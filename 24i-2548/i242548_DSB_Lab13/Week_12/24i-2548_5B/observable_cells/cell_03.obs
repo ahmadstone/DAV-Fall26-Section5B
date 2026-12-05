@@ -1,0 +1,1 @@
+const data = (await FileAttachment("air_quality.csv").csv()).map(d => ({date: d.date, station: d.station, pm25: d.pm25 == null || String(d.pm25).trim() === "" ? null : Number(d.pm25), temperature_c: Number(d.temperature_c), wind_speed_kmh: Number(d.wind_speed_kmh)}));

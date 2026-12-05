@@ -1,0 +1,1 @@
+Inputs.table(aboveDays, {columns: ["date", "station", "pm25", "wind_speed_kmh", "temperature_c"]})

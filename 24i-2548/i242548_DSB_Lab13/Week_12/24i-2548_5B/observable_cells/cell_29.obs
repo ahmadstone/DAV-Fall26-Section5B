@@ -1,0 +1,1 @@
+md`**${aboveDays.length} days above ${alertLimit}**, out of ${selectedValid.length} valid days; ${missingDays.length} readings missing.`

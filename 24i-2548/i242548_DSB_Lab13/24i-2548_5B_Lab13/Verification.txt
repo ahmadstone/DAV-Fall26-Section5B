@@ -1,0 +1,10 @@
+Local verification completed
+- All five Vega-Lite specifications compiled and their dataflows ran.
+- Dashboard rendered offline in headless Microsoft Edge with no page errors.
+- Tested all three stations at limits 30, 75 and 150; counts matched source rows.
+- Default dashboard: 74 exceedances, 86 valid days and 6 missing readings.
+- Visually reviewed the full dashboard.
+- All 33 Observable cells passed the official Observable parser.
+- Adapted all 33 cells to Notebooks 2.0 and executed them in the private online notebook.
+- Tested Green Park at 75 (8 exceedances, 88 valid days, 4 missing) and 150 (0 exceedances).
+- Reloaded the saved notebook: all 33 cells persisted, with Industrial Zone at 75 showing 74 exceedances, 86 valid days and 6 missing readings.

@@ -1,0 +1,88 @@
+const task4_monthly_means = ({
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 680,
+  "height": 320,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    }
+  },
+  "title": "Monthly average PM2.5 by station",
+  "transform": [
+    {
+      "filter": "isValid(datum.pm25)"
+    }
+  ],
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "date",
+      "timeUnit": "yearmonth",
+      "type": "ordinal",
+      "title": "Month",
+      "axis": {
+        "format": "%b %Y",
+        "labelAngle": 0
+      }
+    },
+    "xOffset": {
+      "field": "station",
+      "sort": [
+        "Industrial Zone",
+        "City Center",
+        "Green Park"
+      ]
+    },
+    "y": {
+      "field": "pm25",
+      "aggregate": "mean",
+      "type": "quantitative",
+      "title": "Average PM2.5",
+      "scale": {
+        "zero": true
+      }
+    },
+    "color": {
+      "field": "station",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Industrial Zone",
+          "City Center",
+          "Green Park"
+        ],
+        "range": [
+          "#b44a32",
+          "#27748b",
+          "#508051"
+        ]
+      },
+      "title": "Station"
+    },
+    "tooltip": [
+      {
+        "field": "date",
+        "timeUnit": "yearmonth",
+        "type": "temporal",
+        "format": "%b %Y"
+      },
+      {
+        "field": "station"
+      },
+      {
+        "field": "pm25",
+        "aggregate": "mean",
+        "format": ".2f",
+        "title": "Average PM2.5"
+      },
+      {
+        "aggregate": "count",
+        "title": "Valid readings"
+      }
+    ]
+  }
+});

@@ -1,0 +1,2 @@
+md`## Task 6 Interactive dashboard
+The count uses PM2.5 strictly greater than the selected limit. Missing readings are listed separately.`

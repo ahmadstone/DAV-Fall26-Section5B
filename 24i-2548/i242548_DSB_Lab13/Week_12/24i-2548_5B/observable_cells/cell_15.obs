@@ -1,0 +1,1 @@
+draw({...task4_monthly_means, data: {values: data}})

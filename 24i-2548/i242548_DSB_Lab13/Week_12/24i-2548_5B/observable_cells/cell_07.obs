@@ -1,0 +1,1 @@
+const draw = async function(spec) { const box = document.createElement("div"); await vegaEmbed(box, spec, {actions: false}); return box; };

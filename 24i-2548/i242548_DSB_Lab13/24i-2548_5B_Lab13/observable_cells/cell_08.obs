@@ -1,0 +1,73 @@
+const task2_station_means = ({
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 680,
+  "height": 320,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    }
+  },
+  "title": "Average PM2.5 by station",
+  "transform": [
+    {
+      "filter": "isValid(datum.pm25)"
+    }
+  ],
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "station",
+      "type": "nominal",
+      "sort": "-y",
+      "title": "Station",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "aggregate": "mean",
+      "field": "pm25",
+      "type": "quantitative",
+      "title": "Average PM2.5",
+      "scale": {
+        "zero": true
+      }
+    },
+    "color": {
+      "field": "station",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Industrial Zone",
+          "City Center",
+          "Green Park"
+        ],
+        "range": [
+          "#b44a32",
+          "#27748b",
+          "#508051"
+        ]
+      },
+      "title": "Station"
+    },
+    "tooltip": [
+      {
+        "field": "station"
+      },
+      {
+        "aggregate": "mean",
+        "field": "pm25",
+        "format": ".2f",
+        "title": "Average PM2.5"
+      },
+      {
+        "aggregate": "count",
+        "title": "Valid readings"
+      }
+    ]
+  }
+});

@@ -1,0 +1,1 @@
+import vegaEmbed from "npm:vega-embed@7";

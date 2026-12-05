@@ -1,0 +1,1 @@
+const alertLimit = view(Inputs.range([30,150], {label: "Alert limit", step: 1, value: 75}));

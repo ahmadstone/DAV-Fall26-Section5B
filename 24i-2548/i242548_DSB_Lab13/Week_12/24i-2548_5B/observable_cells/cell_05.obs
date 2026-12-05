@@ -1,0 +1,2 @@
+md`## Task 1
+Total rows: **${data.length}**. Missing PM2.5 readings: **${data.length-validData.length}**. Missing values are excluded from Tasks 2 to 5 using isValid(datum.pm25).`

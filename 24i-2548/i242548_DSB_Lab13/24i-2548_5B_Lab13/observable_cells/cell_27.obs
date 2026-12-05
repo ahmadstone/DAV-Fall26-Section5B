@@ -1,0 +1,1 @@
+const dashboardSpec = ({...task3_daily_trend, title: `${station}: PM2.5 and alert limit ${alertLimit}`, data: {values: selectedRows}, layer: [task3_daily_trend.layer[0], {...task3_daily_trend.layer[1], data: {values: [{limit: alertLimit}]}}]});

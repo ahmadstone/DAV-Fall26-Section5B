@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@observablehq/parser": "^6.1.0"
+  }
+}

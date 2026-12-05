@@ -1,0 +1,1 @@
+const selectedValid = selectedRows.filter(d => d.pm25 !== null && Number.isFinite(d.pm25));
